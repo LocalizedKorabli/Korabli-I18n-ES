@@ -5586,6 +5586,9 @@ msgstr "Enchapado del hangar"
 msgid "IDS_AC_DUAL_SSC_ST_INCLIN"
 msgstr "Pendiente"
 
+msgid "IDS_AC_DUAL_SSC_ST_SIDE"
+msgstr "Mamparo"
+
 msgid "IDS_AC_DUAL_SSC_ST_TRANS"
 msgstr "Transversal"
 
@@ -5615,6 +5618,12 @@ msgstr "Enchapado del hangar"
 
 msgid "IDS_AC_SSC_INCLIN"
 msgstr "Pendiente"
+
+msgid "IDS_AC_SSC_SGBARBETTE"
+msgstr "Blindaje de la barbeta de la batería secundaria"
+
+msgid "IDS_AC_SSC_SGTOP"
+msgstr "Blindaje de la barbeta de la batería secundaria"
 
 msgid "IDS_ADD"
 msgstr "Añadir"
@@ -6130,6 +6139,13 @@ msgstr "ATAQUE AÉREO"
 msgid "IDS_AIR_SUPPORT_CALL_FIGHTER"
 msgstr "Espera a que tus interceptores lleguen al punto de llamada"
 
+msgid "IDS_AIR_SUPPORT_CALL_PATROL_DIVE"
+msgstr "Espera a que los bombarderos en alerta lleguen a la zona de llamada"
+
+msgid "IDS_AIR_SUPPORT_CALL_PATROL_FIGHTER"
+msgstr ""
+"Espera a que los aviones de ataque en alerta lleguen a la zona de llamada"
+
 msgid "IDS_AIR_SUPPORT_CALL_SCOUT"
 msgstr ""
 "Espera a que tus aviones de reconocimiento lleguen al punto de llamada"
@@ -6140,6 +6156,9 @@ msgstr "Espera a que tus aviones de humo lleguen al punto de llamada"
 msgid "IDS_AIR_SUPPORT_CALL_SPY"
 msgstr "Espera a que tus exploradores lleguen al punto de llamada"
 
+msgid "IDS_AIR_SUPPORT_FIGHTERS_AVAILABLE"
+msgstr "Interceptores disponibles"
+
 msgid "IDS_AIR_SUPPORT_HE_AVAILABLE"
 msgstr "Ataque aéreo con bombas AE disponible"
 
@@ -6148,6 +6167,12 @@ msgstr "Escuadrillas disponibles"
 
 msgid "IDS_AIR_SUPPORT_INFO_PANEL_CHARGE_TIME"
 msgstr "Tiempo de recarga"
+
+msgid "IDS_AIR_SUPPORT_PATROL_BOMBERS_AVAILABLE"
+msgstr "Bombarderos en alerta disponibles"
+
+msgid "IDS_AIR_SUPPORT_PATROL_FIGHTERS_AVAILABLE"
+msgstr "Aviones de ataque en alerta disponibles"
 
 msgid "IDS_AIR_SUPPORT_SCOUT_AVAILABLE"
 msgstr "Exploradores de escolta disponibles"
@@ -6623,8 +6648,26 @@ msgstr "Torpedos de hielo"
 msgid "IDS_AMMUNITION"
 msgstr "Munición"
 
-msgid "IDS_AMMUNITION_AIR_SUPPORT"
+msgid "IDS_AMMUNITION_AIR_SUPPORT_DAMAGE"
 msgstr "Ataque aéreo"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_FIGHTER"
+msgstr "Escuadrilla de apoyo"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_PATROL_DIVE"
+msgstr "Escuadrilla en alerta"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_PATROL_FIGHTER"
+msgstr "Escuadrilla en alerta"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SCOUT"
+msgstr "Escuadrilla de apoyo"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SMOKE"
+msgstr "Escuadrilla de apoyo"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SPY"
+msgstr "Escuadrilla de apoyo"
 
 msgid "IDS_AMMUNITION_AND_CONSUMABLES"
 msgstr "MUNICIÓN Y CONSUMIBLES"
@@ -7605,6 +7648,9 @@ msgstr "Batalla asimétrica"
 
 msgid "IDS_ASYMM_COOP_SPECIAL"
 msgstr "Batalla asimétrica"
+
+msgid "IDS_AS_HERANGE_BONUS_CHANGED"
+msgstr "El alcance del ataque aéreo (AE) se ha ampliado"
 
 msgid "IDS_ATBA_EFFICIENCY_HIGH"
 msgstr "Alta eficacia de la batería secundaria"
@@ -9516,23 +9562,6 @@ msgstr "Resultados de batalla"
 msgid "IDS_BATTLE_RESULTS_NOTIFICATION_TEXT_FOR_SPECTATORS"
 msgstr "Resultados de la batalla en la que has participado como espectador."
 
-msgid "IDS_BATTLE_RESULT_BLOCK_HEADER_HW2020"
-msgstr "TU PUNTUACIÓN"
-
-msgid "IDS_BATTLE_RESULT_DESCRIPTION_HW2020"
-msgstr ""
-"La batalla se ha terminado para ti. Puedes ir al puerto y entrar en una "
-"nueva batalla. El barco que ahora tienes seleccionado estará desbloqueado."
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_BAD"
-msgstr "¡Buen intento!"
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_MATCH"
-msgstr "¡Lo has bordado!"
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_PORTAL"
-msgstr "¡Lo has bordado!"
-
 msgid "IDS_BATTLE_ROYALE"
 msgstr "Batalla salvaje"
 
@@ -9594,6 +9623,9 @@ msgstr "Bombas caídas cerca"
 
 msgid "IDS_BATTLE_STATS_AIRPLANES_MAIN_SQUAD"
 msgstr "Aviación"
+
+msgid "IDS_BATTLE_STATS_AIRPLANES_PATROL_AIRSUP"
+msgstr "Aviación en alerta"
 
 msgid "IDS_BATTLE_STATS_AIRPLANES_TORPEDOES_HITS"
 msgstr "Impactos de torpedo"
@@ -10444,18 +10476,6 @@ msgstr "Tiempo de ataque"
 msgid "IDS_BATTLE_TASK_TEXT_HEADER_OP_02_02_MAIN_TASK_PART_2"
 msgstr "Defiende el aeródromo"
 
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PORTAL"
-msgstr "El Portal se abre en:"
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PORTAL_ON"
-msgstr "El Portal está abierto"
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PREPARE_TO_ARENA"
-msgstr "¡Prepárate para el tránsito al Octágono!"
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PREPARE_TO_ARENA_SPECTATOR"
-msgstr "Los barcos que queden en pie se trasladarán al Octágono"
-
 msgid "IDS_BATTLE_TASK_TEXT_HEADER_WAY01_START"
 msgstr "Llegada del convoy Alfa"
 
@@ -10959,6 +10979,177 @@ msgstr "COMBUSTIBLE"
 msgid "IDS_BETA_MISSILE_HEIGHT_INDICATOR"
 msgstr "ALTURA"
 
+msgid "IDS_BETTING_BATTLES_LEFT_COLON"
+msgstr "Batallas restantes en el intento:"
+
+msgid "IDS_BETTING_BATTLES_PER_TRY_COLON"
+msgstr "Batallas en el intento: %(_amount)s"
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE"
+msgstr "Aceptar desafío"
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE_WARNING_MAX_BET_LIMIT"
+msgstr "Ya has aceptado el número máximo de desafíos."
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE_WARNING_SAME_BET"
+msgstr "No puedes aceptar desafíos idénticos."
+
+msgid "IDS_BETTING_BUTTON_PURCHASE"
+msgstr "Comprar"
+
+msgid "IDS_BETTING_BUTTON_PURCHASE_DEFICIT"
+msgstr "Falta"
+
+msgid "IDS_BETTING_COMMON_TITLE"
+msgstr "Desafíos"
+
+msgid "IDS_BETTING_CONDITIONS_TOOLTIP_DESCRIPTION"
+msgstr ""
+"Acepta un desafío en la pantalla de misiones de combate, cumple las "
+"condiciones y obtén recompensas."
+
+msgid "IDS_BETTING_CONDITIONS_TOOLTIP_HEADER"
+msgstr "Cómo usar"
+
+msgid "IDS_BETTING_DEACTIVATE_DESCRIPTION"
+msgstr ""
+"Este desafío se perderá, ya que has comenzado a completarlo.\n"
+"¿Finalizar el desafío?"
+
+msgid "IDS_BETTING_DESCRIPTION_TEXT"
+msgstr ""
+"Por cumplir las condiciones del desafío, recibirás la recompensa indicada.\n"
+"El desafío aceptado se descuenta automáticamente de tu inventario."
+
+msgid "IDS_BETTING_DESCRIPTION_TITLE"
+msgstr "Acepta un desafío"
+
+msgid "IDS_BETTING_EMPTY_SLOT_FOR_TASK"
+msgstr "Sin desafío aceptado"
+
+msgid "IDS_BETTING_IN_STOCK"
+msgstr "Disponible: %(_amount)s"
+
+msgid "IDS_BETTING_ITEM_TOOLTIP_MOUSE_INSTRUCTION"
+msgstr "Condiciones del desafío"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE"
+msgstr ""
+"No se puede completar con el barco seleccionado en este tipo de batalla"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE_BATTLE_TYPE"
+msgstr "No se puede completar en este tipo de batalla"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE_SHIP"
+msgstr "No se puede completar con el barco seleccionado"
+
+msgid "IDS_BETTING_RARITY_COMMON"
+msgstr "Estándares"
+
+msgid "IDS_BETTING_RARITY_COMMON_TITLE_FULL"
+msgstr "Desafío estándar"
+
+msgid "IDS_BETTING_RARITY_ELITE"
+msgstr "Élite"
+
+msgid "IDS_BETTING_RARITY_ELITE_TITLE_FULL"
+msgstr "Desafío de élite"
+
+msgid "IDS_BETTING_RARITY_LEGENDARY"
+msgstr "Legendarios"
+
+msgid "IDS_BETTING_RARITY_LEGENDARY_TITLE_FULL"
+msgstr "Desafío legendario"
+
+msgid "IDS_BETTING_RARITY_RARE"
+msgstr "Insólitos"
+
+msgid "IDS_BETTING_RARITY_RARE_TITLE_FULL"
+msgstr "Desafío insólito"
+
+msgid "IDS_BETTING_RARITY_UNCOMMON"
+msgstr "Especiales"
+
+msgid "IDS_BETTING_RARITY_UNCOMMON_TITLE_FULL"
+msgstr "Desafío especial"
+
+msgid "IDS_BETTING_REWARDS_LIST_TITLE"
+msgstr "Recompensas al finalizar:"
+
+msgid "IDS_BETTING_REWARDS_TOOLTIP_HEADER"
+msgstr "Recompensas por completar el desafío"
+
+msgid "IDS_BETTING_RULES_BUTTON"
+msgstr "Reglas"
+
+msgid "IDS_BETTING_SKIP_DESCRIPTION"
+msgstr ""
+"Se restablecerá el progreso actual del desafío.\n"
+"¿Finalizar el intento?"
+
+msgid "IDS_BETTING_TASK_EXPLAIN_TOOLTIP"
+msgstr ""
+"Selecciona el desafío que quieras aceptar. Los desafíos varían según su "
+"rareza, condiciones de cumplimiento y recompensas. Puedes aceptar varios "
+"desafíos a la vez."
+
+msgid "IDS_BETTING_TASK_IN_PROGRESS"
+msgstr "Activos"
+
+msgid "IDS_BETTING_TRIES"
+msgstr "Cantidad de intentos: %(_amount)s"
+
+msgid "IDS_BETTING_TRIES_BUTTON_PAUSE"
+msgstr "Pausar"
+
+msgid "IDS_BETTING_TRIES_BUTTON_RESUME"
+msgstr "Reanudar"
+
+msgid "IDS_BETTING_TRIES_BUTTON_SKIP"
+msgstr "Finalizar intento"
+
+msgid "IDS_BETTING_TRIES_LEFT_COLON"
+msgstr "Intento:"
+
+msgid "IDS_BETTING_TRIES_STATUS_PAUSE"
+msgstr "En pausa"
+
+msgid "IDS_BETTING_TRIES_STATUS_UNAVAILABLE"
+msgstr "No se puede completar en esta batalla"
+
+msgid "IDS_BETTING_TRY_FINISHED"
+msgstr "Intento finalizado"
+
+msgid "IDS_BETTING_TYPE_PCOJ001_WINSTREAK_COMMON"
+msgstr "Victorias I"
+
+msgid "IDS_BETTING_TYPE_PCOJ002_WINSTREAK_COMMON2"
+msgstr "Victorias II"
+
+msgid "IDS_BETTING_TYPE_PCOJ003_SHIPSDESTROYED_COMMON"
+msgstr "Destrucciones I"
+
+msgid "IDS_BETTING_TYPE_PCOJ004_SHIPSDESTROYED_COMMON2"
+msgstr "Destrucciones II"
+
+msgid "IDS_BETTING_TYPE_PCOJ005_BASEXP_UNCOMMON"
+msgstr "XP base I"
+
+msgid "IDS_BETTING_TYPE_PCOJ006_BASEXP_UNCOMMON2"
+msgstr "XP base II"
+
+msgid "IDS_BETTING_TYPE_PCOJ007_ACHIEVEMENTS_UNCOMMON"
+msgstr "Logros I"
+
+msgid "IDS_BETTING_TYPE_PCOJ008_ACHIEVEMENTS_UNCOMMON2"
+msgstr "Logros II"
+
+msgid "IDS_BETTING_TYPE_PCOJ009_TEAMPOSITION_RARE"
+msgstr "Puesto en la tabla I"
+
+msgid "IDS_BETTING_TYPE_PCOJ010_TEAMPOSITION_RARE2"
+msgstr "Puesto en la tabla II"
+
 msgid "IDS_BIP_SESSION_PREMIUM_EVENT_START"
 msgstr "Inicio de la sesión premium"
 
@@ -10993,10 +11184,16 @@ msgstr "Bombarderos"
 msgid "IDS_BOMBER_AIRSUP"
 msgstr "Ataque aéreo: bombarderos"
 
+msgid "IDS_BOMBER_PATROL_AIRSUP"
+msgstr "Bombarderos de patrulla"
+
 msgid "IDS_BOMBS"
 msgstr "Bombas"
 
 msgid "IDS_BOMBS_AIRSUP"
+msgstr "Bombas"
+
+msgid "IDS_BOMBS_PATROL_AIRSUP"
 msgstr "Bombas"
 
 msgid "IDS_BOMBS_RELEASED"
@@ -11559,6 +11756,9 @@ msgstr "Finaliza el %(date)s"
 msgid "IDS_CAMPAIGN"
 msgstr "Campaña"
 
+msgid "IDS_CAMPAIGNS_TASKS"
+msgstr "Campañas"
+
 msgid "IDS_CAMPAIGNS_TITLE"
 msgstr "Campañas"
 
@@ -11964,6 +12164,9 @@ msgstr "Número de impactos y daño causado por aviones"
 msgid "IDS_CAUSED_AIRPLANES_HINT_AIRSUP"
 msgstr "Número de impactos y daño causado por bombas"
 
+msgid "IDS_CAUSED_AIRPLANES_HINT_PATROL_AIRSUP"
+msgstr "Número de impactos y daño causado por escuadrones de patrulla"
+
 msgid "IDS_CAUSED_AMMO_AP_HINT"
 msgstr "Número de impactos y daño causado por proyectiles AP"
 
@@ -11995,6 +12198,9 @@ msgid "IDS_CAUSED_BOMBS_AIRSUP_HINT"
 msgstr "Número de impactos y daño causado por bombas"
 
 msgid "IDS_CAUSED_BOMBS_HINT"
+msgstr "Número de impactos y daño causado por bombas"
+
+msgid "IDS_CAUSED_BOMBS_PATROL_AIRSUP_HINT"
 msgstr "Número de impactos y daño causado por bombas"
 
 msgid "IDS_CAUSED_BOMBS_RELEASED_HINT"
@@ -12077,6 +12283,9 @@ msgstr "Número de impactos y daño causado por cohetes"
 
 msgid "IDS_CAUSED_ROCKETS_HINT"
 msgstr "Número de golpes y daño causado por cohetes"
+
+msgid "IDS_CAUSED_ROCKETS_PATROL_AIRSUP_HINT"
+msgstr "Número de impactos y daño causado por cohetes"
 
 msgid "IDS_CAUSED_ROCKETS_RELEASED_HINT"
 msgstr "Número de cohetes lanzados"
@@ -13342,9 +13551,6 @@ msgstr "Batalla en equipo"
 
 msgid "IDS_CMD_GAME_MENU_HOTKEY"
 msgstr "Pulsa Esc para abrir el menú principal"
-
-msgid "IDS_CMD_HIDE_OR_SHOW_BATTLE_RESULTS_HW2020"
-msgstr "Ocultar/mostrar"
 
 msgid "IDS_CMD_QUICK_AYE_AYE_MESSAGE"
 msgstr "¡Recibido!"
@@ -15474,7 +15680,7 @@ msgid "IDS_CONSUME_FIGHTER"
 msgstr "Caza"
 
 msgid "IDS_CONSUME_FIGHTERS"
-msgstr "Cazas"
+msgstr "Cazas e interceptores"
 
 msgid "IDS_CONSUME_SCOUT"
 msgstr "Aviación de detección"
@@ -23255,44 +23461,30 @@ msgstr ""
 "actualización 27.2, se eliminará sin compensación."
 
 msgid "IDS_CURRENCY_EVENTUM_3"
-msgstr "Ciberfichas"
+msgstr "Fichas europeas"
 
 msgid "IDS_CURRENCY_EVENTUM_3_GET_DESCRIPTION"
-msgstr ""
-"De un paquete en la Armería durante un tiempo limitado en la actualización "
-"26.11."
+msgstr "Por completar misiones de combate y de paquetes en la Armería."
 
 msgid "IDS_CURRENCY_EVENTUM_3_SPEND_DESCRIPTION"
-msgstr ""
-"En paquetes progresivos con los contenedores premium «Cofre Cibernético» y "
-"el acorazado de nivel X «Ciberslava» con el camuflaje permanente «Ciudad de "
-"Kítezh», en los comandantes Ciberslav y Miloslava, así como en otros "
-"artículos durante un tiempo limitado en la actualización 26.11."
+msgstr "Para artículos de la Armería."
 
 msgid "IDS_CURRENCY_EVENTUM_3_STATUS"
-msgstr ""
-"Recurso temporal del evento «Ciberslav». Con la publicación de la "
-"actualización 26.12, se eliminará sin compensación."
+msgstr "Recurso temporal"
 
 msgid "IDS_CURRENCY_EVENTUM_4"
-msgstr "Fichas de la antigua Rus"
+msgstr "Sobres rojos"
 
 msgid "IDS_CURRENCY_EVENTUM_4_GET_DESCRIPTION"
-msgstr ""
-"Por completar misiones de combate durante un tiempo limitado y de paquetes "
-"en la Armería hasta el final de la actualización 26.10."
+msgstr " "
 
 msgid "IDS_CURRENCY_EVENTUM_4_SPEND_DESCRIPTION"
-msgstr ""
-"En el paquete con el nuevo crucero de nivel VIII «Knyaginya Olga» con el "
-"camuflaje permanente «Barca principesca» y la bandera, en los contenedores "
-"«Cofre», así como otros artículos durante un tiempo limitado en la "
-"actualización 26.10."
+msgstr " "
 
 msgid "IDS_CURRENCY_EVENTUM_4_STATUS"
 msgstr ""
-"Recurso temporal. Con la publicación de la actualización 26.11, las fichas "
-"se eliminarán sin compensación."
+"Recurso temporal. Con la publicación de la actualización 27.4, los sobres se"
+" eliminarán sin compensación."
 
 msgid "IDS_CURRENCY_EVENTUM_5"
 msgstr "Fragmentos de mapa"
@@ -23601,9 +23793,6 @@ msgid "IDS_CURRENCY_SHIPCOIN_SPEND_DESCRIPTION"
 msgstr ""
 "Se puede usar para obtener cualquier barco investigable del nivel "
 "correspondiente en la sección «Árbol tecnológico»."
-
-msgid "IDS_CURRENCY_SHIPCOMPONENT"
-msgstr "Plano — %(_shipName)s"
 
 msgid "IDS_CURRENCY_SHIPCOMPONENT_GET_DESCRIPTION"
 msgstr "Por participar en eventos, y también a cambio de materiales."
@@ -24305,11 +24494,20 @@ msgstr "Minin y Pozharski"
 msgid "IDS_DECAL_PCED055_NAME"
 msgstr "Camachuelo precioso"
 
+msgid "IDS_DECAL_PCED056_NAME"
+msgstr "Año de la Cabra de Fuego"
+
+msgid "IDS_DECAL_PCED057_NAME"
+msgstr "Monstruo de Storsjön"
+
 msgid "IDS_DECAL_PCED058_NAME"
 msgstr "Escena del crimen"
 
 msgid "IDS_DECAL_PCED059_NAME"
 msgstr "Mano de la justicia"
+
+msgid "IDS_DECAL_PCED060_NAME"
+msgstr "Troll"
 
 msgid "IDS_DECAL_PCED065_NAME"
 msgstr "Camachuelo"
@@ -25679,15 +25877,6 @@ msgstr "Temporalmente no disponible"
 msgid "IDS_DIGEST_CARD_MOCK_SUBHEADER"
 msgstr "Inténtalo más tarde"
 
-msgid "IDS_DIPLOMACY_ACCEPT_INVITE"
-msgstr "Unirse a una división"
-
-msgid "IDS_DIPLOMACY_CANCEL_INVITE"
-msgstr "Anular"
-
-msgid "IDS_DIPLOMACY_DECLINE_INVITE"
-msgstr "Rechazar"
-
 msgid "IDS_DIPLOMACY_FEEDBACK_REJECTED_MESSAGE_1"
 msgstr "Espera a que respondan a los mensajes que ya has enviado."
 
@@ -25730,20 +25919,8 @@ msgstr "El jugador rechazó tu solicitud."
 msgid "IDS_DIPLOMACY_FEEDBACK_REJECTED_MESSAGE_9"
 msgstr "Eres el único jugador en la división."
 
-msgid "IDS_DIPLOMACY_INVITE"
-msgstr "Invitar a la división"
-
-msgid "IDS_DIPLOMACY_LEAVE"
-msgstr "Abandonar división"
-
-msgid "IDS_DIPLOMACY_LOG_AWAIT_ANSWER"
-msgstr "Esperando una respuesta de %(playerName)s."
-
 msgid "IDS_DIPLOMACY_LOG_INVITE_ACCEPTED"
 msgstr "se ha unido a la división"
-
-msgid "IDS_DIPLOMACY_LOG_REQUEST_AWAITS"
-msgstr "%(playerName)s te ha invitado a unirte a una división."
 
 msgid "IDS_DIPLOMACY_LOG_TEAM_MEMBER_QUIT"
 msgstr "ha dejado la división"
@@ -26023,13 +26200,11 @@ msgstr "Puerto"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DEPTHCHARGE"
 msgstr ""
-"<p>Lleva a cabo el bombardeo aéreo de la zona marcada con cargas de "
-"profundidad.</p><p class=\"p_spacing\"> </p><p>Las cargas de profundidad "
-"permanecen en el agua durante un tiempo determinado y explotan cerca de "
-"submarinos u otros objetivos. Tienen posibilidades de causar incendios, "
-"inundaciones e incapacitar módulos. Aumentan la probabilidad de incapacitar "
-"el sonar. Destruyen torpedos y minas, e infligen daño leve a objetivos de "
-"superficie.</p>"
+"<p>Realiza un bombardeo del área marcada con cargas de profundidad.</p><p "
+"class=\"p_spacing\"> </p><p>Las cargas de profundidad se mantienen en el "
+"agua y explotan cerca de submarinos u otros objetivos. Infligen daño a los "
+"enemigos, destruyen torpedos y minas. Pueden inutilizar el sonar y otros "
+"módulos.</p>"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DEPTHCHARGE_AUTO"
 msgstr ""
@@ -26042,8 +26217,23 @@ msgstr ""
 "Destruyen torpedos y minas, e infligen daño leve a objetivos de "
 "superficie.</p>"
 
+msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DIVE_PATROL_DIVE_HE"
+msgstr ""
+"<p>Atacan automáticamente a los barcos enemigos en el área seleccionada con "
+"una serie de bombas AE.</p><p class=\"p_spacing\"> </p><p>No detectan barcos"
+" enemigos.</p>"
+
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_FIGHTER_FIGHTER"
-msgstr "Atacan automáticamente los aviones enemigos en el área seleccionada."
+msgstr ""
+"<p>Atacan automáticamente los aviones enemigos en el área "
+"seleccionada.</p><p class=\"p_spacing\"> </p><p>No detectan barcos "
+"enemigos.</p>"
+
+msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_FIGHTER_PATROL_FIGHTER_HE"
+msgstr ""
+"<p>Atacan automáticamente a los barcos enemigos en el área seleccionada con "
+"cohetes AE.</p><p class=\"p_spacing\"> </p><p>No detectan barcos "
+"enemigos.</p>"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_HE"
 msgstr ""
@@ -26490,8 +26680,14 @@ msgstr ""
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_DEPTHCHARGE"
 msgstr "Bombas de profundidad (DC)"
 
+msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_DIVE_PATROL_DIVE_HE"
+msgstr "Bombarderos en patrulla (AE)"
+
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_FIGHTER_FIGHTER"
 msgstr "Interceptores"
+
+msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_FIGHTER_PATROL_FIGHTER_HE"
+msgstr "Aviones de ataque en patrulla (AE)"
 
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_HE"
 msgstr "Bombas altamente explosivas (AE)"
@@ -26722,7 +26918,7 @@ msgid "IDS_DOCK_BANNER_CASUAL_CVC"
 msgstr "Batalla naval"
 
 msgid "IDS_DOCK_BANNER_DIGEST"
-msgstr "¡Bienvenido de nuevo!"
+msgstr "Resumen"
 
 msgid "IDS_DOCK_BANNER_KEY_TARGET"
 msgstr "Objetivo clave"
@@ -35556,8 +35752,42 @@ msgstr ""
 msgid "IDS_EMAIL"
 msgstr "Dirección de email:"
 
+msgid "IDS_EMOJIPACK_SET_TITLE"
+msgstr "Contenido del paquete:"
+
+msgid "IDS_EMOJIPACK_SUBTYPE"
+msgstr "Paquete de reacciones"
+
+msgid "IDS_EMOJIS_ALL_UNSELECT"
+msgstr "Reiniciar"
+
 msgid "IDS_EMOJI_COMPLAIN"
 msgstr "Quejas"
+
+msgid "IDS_EMOJI_EXIT_WITHOUT_SAVING"
+msgstr "¿Continuar sin guardar los cambios?"
+
+msgid "IDS_EMOJI_PACK_SELECT"
+msgstr "A favoritos"
+
+msgid "IDS_EMOJI_PCOP001_DESCRIPTION"
+msgstr ""
+"Un conjunto de reacciones universal para cualquier situación en combate."
+
+msgid "IDS_EMOJI_PCOP001_NAME"
+msgstr "Estándares"
+
+msgid "IDS_EMOJI_PCOP002_DESCRIPTION"
+msgstr "Paquete dedicado a la celebración del Año Nuevo lunar."
+
+msgid "IDS_EMOJI_PCOP002_NAME"
+msgstr "Año Nuevo lunar"
+
+msgid "IDS_EMOJI_PCOP003_DESCRIPTION"
+msgstr "Un conjunto de reacciones estándar inspirado en el ambiente festivo."
+
+msgid "IDS_EMOJI_PCOP003_NAME"
+msgstr "Año Nuevo"
 
 msgid "IDS_EMOJI_REACTIONS"
 msgstr "Reacciones"
@@ -35565,44 +35795,161 @@ msgstr "Reacciones"
 msgid "IDS_EMOJI_REPLAY_PLAYING"
 msgstr "No puedes enviar reacciones en las repeticiones."
 
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM"
+msgstr "Reacciones"
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_DESCRIPTION"
+msgstr "Todas las reacciones que puedes enviar a otros jugadores en batalla."
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_HEADER"
+msgstr "Reacciones"
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_MOUSE_INSTRUCTION"
+msgstr "Ir a la pantalla «Reacciones»"
+
 msgid "IDS_EMOJI_TIMEOUT"
 msgstr "El tiempo para enviar reacciones ha expirado."
+
+msgid "IDS_EMOJI_TOOLTIP_CATEGORY"
+msgstr "Reacción"
+
+msgid "IDS_EMOJI_TOOLTIP_DEFAULT_SELECT_STATUS"
+msgstr "En el conjunto por defecto"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_AFK"
 msgstr "Ausente del ordenador/AFK"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_ANCHOR"
-msgstr " "
+msgstr "Ancla"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_CLOWN"
-msgstr " "
+msgstr "Payaso"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_CRAYFISH"
-msgstr " "
+msgstr "Cangrejo de río"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FIRE"
-msgstr " "
+msgstr "Fuego"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FISHBONE"
-msgstr " "
+msgstr "Espina de pescado"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FLAG"
 msgstr "Conducta antideportiva"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_HANDSHAKE"
-msgstr " "
+msgstr "Apretón de manos"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_LIFEBUOY"
-msgstr " "
+msgstr "Salvavidas"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_LIKE"
-msgstr " "
+msgstr "Me gusta"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_RESPECT"
-msgstr " "
+msgstr "Respeto"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_TOXIC"
 msgstr "Insultos"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_DOG"
+msgstr "Perro"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_DRAGON"
+msgstr "Dragón"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_GOAT"
+msgstr "Cabra"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_HORSE"
+msgstr "Caballo"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_MONKEY"
+msgstr "Mono"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_OX"
+msgstr "Toro"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_PIG"
+msgstr "Jabalí"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_RABBIT"
+msgstr "Conejo"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_RAT"
+msgstr "Rata"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_ROOSTER"
+msgstr "Gallo"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_SNAKE"
+msgstr "Serpiente"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_TIGER"
+msgstr "Tigre"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_AFK"
+msgstr "Ausente del ordenador/AFK"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_ANCHOR"
+msgstr "Ancla"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_CLOWN"
+msgstr "Payaso"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_CRAYFISH"
+msgstr "Cangrejo de río"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FIRE"
+msgstr "Fuego"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FISHBONE"
+msgstr "Espina de pescado"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FLAG"
+msgstr "Conducta antideportiva"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_HANDSHAKE"
+msgstr "Apretón de manos"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_LIFEBUOY"
+msgstr "Salvavidas"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_LIKE"
+msgstr "Me gusta"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_RESPECT"
+msgstr "Respeto"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_TOXIC"
+msgstr "Insultos"
+
+msgid "IDS_EMOJI_TOOLTIP_PACK_SELECT"
+msgstr "Todas las reacciones del conjunto ya están en favoritos"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT"
+msgstr "Añadir a favoritos"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECTED_STATUS"
+msgstr "Añadida"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_PACK"
+msgstr "Sustituir todas las reacciones de favoritos por las de este conjunto"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_RANDOM"
+msgstr "Crear un conjunto con reacciones aleatorias"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_WHEN_LIMIT"
+msgstr "Se ha añadido el número máximo de reacciones"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT"
+msgstr "Quitar de favoritos"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT_ALL"
+msgstr "Restablecer el conjunto de reacciones actual"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT_LOCK"
+msgstr "El conjunto debe tener al menos una reacción."
 
 msgid "IDS_EMPTY_LOGIN"
 msgstr "Por favor usa tu dirección de email para iniciar sesión."
@@ -37404,9 +37751,6 @@ msgstr "Recompensa por la victoria de tu equipo"
 
 msgid "IDS_EVENT_PAST_PERIOD_WINNERS"
 msgstr "Ganador del día anterior"
-
-msgid "IDS_EVENT_PORTAL_TEAM"
-msgstr "Equipo:"
 
 msgid "IDS_EVENT_PROMO_CHOICE_CANCEL"
 msgstr "SALTAR"
@@ -39572,7 +39916,7 @@ msgid "IDS_FIGHTER"
 msgstr "Aviones de ataque"
 
 msgid "IDS_FIGHTER_AIRSUP"
-msgstr "Ataque aéreo: cazas"
+msgstr "Grupo aéreo. Interceptores"
 
 msgid "IDS_FIGHTER_ALT"
 msgstr "Aviones de ataque tácticos"
@@ -39582,6 +39926,9 @@ msgstr "Aviones de ataque (AP)"
 
 msgid "IDS_FIGHTER_HE"
 msgstr "Aviones de ataque (AE)"
+
+msgid "IDS_FIGHTER_PATROL_AIRSUP"
+msgstr "Aviones de ataque de patrulla"
 
 msgid "IDS_FILL"
 msgstr "Añadir"
@@ -40973,6 +41320,14 @@ msgstr "Glühschwanz"
 
 msgid "IDS_GMAPDAMAGE_COEFF_CHANGED"
 msgstr "Daño de los proyectiles AP de la batería principal aumentado"
+
+msgid "IDS_GMDAMAGE_COEFF_CHANGED"
+msgstr "El daño de los proyectiles de la batería principal ha aumentado"
+
+msgid "IDS_GMDRUM_SHOT_DELAY_CHANGED"
+msgstr ""
+"El tiempo de recarga de la serie de salvas y el intervalo entre salvas se "
+"han reducido"
 
 msgid "IDS_GMIDEAL_RADIUS_CHANGED"
 msgstr "Dispersión máxima de los proyectiles de la batería principal reducida"
@@ -43002,6 +43357,28 @@ msgstr "Hank Bailey"
 msgid "IDS_HANNOVER_CAP"
 msgstr "Walter Wittenberg"
 
+msgid "IDS_HARALD_LEGEND"
+msgstr "Harald Hardråde"
+
+msgid "IDS_HARALD_LEGEND_DESC"
+msgstr ""
+"<p>Harald III el Severo (1015–1066), rey de Noruega, caudillo militar y "
+"poeta escaldo, fundador de la ciudad de Oslo.</p><p class=\"p_spacing\"> "
+"</p><p>A los 15 años, junto con su hermano Olaf el Santo, luchó por el trono"
+" noruego en la batalla de Stiklestad. Tras la derrota, el joven herido huyó "
+"del país y encontró refugio en la corte del príncipe Yaroslav el "
+"Sabio.</p><p class=\"p_spacing\"> </p><p>En la década de 1030–1040, el "
+"futuro caudillo sirvió en la guardia varega, una tropa mercenaria de élite "
+"al servicio del emperador bizantino, y participó en campañas y batallas en "
+"Asia Menor, Sicilia y Bulgaria.</p><p class=\"p_spacing\"> </p><p>En la "
+"década de 1040, Harald se casó con Isabel, hija de Yaroslav el Sabio, y "
+"regresó a Noruega, donde se convirtió en cogobernante de su sobrino Magnus "
+"el Bueno y, tras la muerte de este, en rey único.</p><p class=\"p_spacing\">"
+" </p><p>En 1066, el konung emprendió un intento de conquistar Inglaterra. "
+"Pero el ejército noruego fue completamente derrotado en la batalla de "
+"Stamford Bridge, y el propio Harald el Severo murió alcanzado por una "
+"flecha.</p>"
+
 msgid "IDS_HARD_LEVEL_BOT_STATUS"
 msgstr "Bot. IA de alto nivel."
 
@@ -43281,6 +43658,12 @@ msgstr "Sistema de combustible dañado"
 
 msgid "IDS_HELP_ON_OFF_AD_AND_HE"
 msgstr "Habilitar/Deshabilitar armamento secundario y cañones AA"
+
+msgid "IDS_HELP_PATROL_DIVE_HE"
+msgstr "Bombardero en espera (AE)"
+
+msgid "IDS_HELP_PATROL_FIGHTER_HE"
+msgstr "Avión de ataque en espera (AE)"
 
 msgid "IDS_HELP_PECULIARITIES_AIRCARRIER_1"
 msgstr "Aviación"
@@ -43960,7 +44343,7 @@ msgid "IDS_HINT_CHECKBOX_FILTER_GROUP_DISABLE"
 msgstr "Restablecer barcos del grupo"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_GROUP_NOT_AVAILABLE"
-msgstr "No has añadido barcos a este grupo"
+msgstr "Barcos de este grupo no disponibles"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_LEVEL"
 msgstr "Mostrar barcos de nivel %(level)s"
@@ -44343,9 +44726,6 @@ msgstr "Ingresar en el canal"
 
 msgid "IDS_HINT_LEFT_CLICK_FOR_FURTHER_INFO"
 msgstr "Ver información detallada"
-
-msgid "IDS_HINT_LEFT_CLICK_FOR_SELECT_EVENT_TYPE"
-msgstr "Seleccionar tipo de batalla"
 
 msgid "IDS_HINT_LEFT_CLICK_TO_GET_DETAILED_SHIP_INFO"
 msgstr "Más información sobre el barco."
@@ -45640,6 +46020,16 @@ msgstr "Desactivado"
 
 msgid "IDS_IS_TURNED_ON"
 msgstr "Activado"
+
+msgid "IDS_IS_WRONG_BATTLE_TYPE"
+msgstr "No se puede completar en este tipo de batalla"
+
+msgid "IDS_IS_WRONG_SHIP"
+msgstr "No se puede completar con el barco seleccionado"
+
+msgid "IDS_IS_WRONG_SHIP_AND_BATTLE_TYPE"
+msgstr ""
+"No se puede completar con el barco seleccionado en este tipo de batalla"
 
 msgid "IDS_ITALY"
 msgstr "Italia"
@@ -51011,6 +51401,34 @@ msgstr "Reglas de los tipos de batalla"
 msgid "IDS_MODAL_WINDOW_BATTLE_RULES_HEADER"
 msgstr "Características"
 
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_HEADER"
+msgstr "Reglas"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_HEADER"
+msgstr "Condiciones del desafío"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_TEXT_1"
+msgstr "Puedes consultar las condiciones del desafío antes de aceptarlo."
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_TEXT_2"
+msgstr ""
+"Recibirás recompensas por completar con éxito todas las condiciones del "
+"desafío."
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_HEADER"
+msgstr "Intentos"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_TEXT_1"
+msgstr ""
+"Tendrás varios intentos para completar el desafío. El progreso obtenido en "
+"distintos intentos no se acumula. Puedes finalizar un intento ya iniciado en"
+" cualquier momento."
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_TEXT_2"
+msgstr ""
+"Puedes poner el desafío en pausa. Para continuar completando el desafío, "
+"pulsa el botón «Reanudar»."
+
 msgid "IDS_MODAL_WINDOW_BRAWLBATTLE_RULES_HEADER"
 msgstr "Refriega"
 
@@ -51249,6 +51667,20 @@ msgstr "Desmontar todas"
 
 msgid "IDS_MODAL_WINDOW_ECONOMIC_BOOSTS_UNAVAILABLE_FOR_THAT_SHIP"
 msgstr "Las bonificaciones económicas no están disponibles para este barco"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_HEADER"
+msgstr "REACCIONES"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1"
+msgstr "Favoritos"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1_DESCRIPTION"
+msgstr ""
+"Conjunto de reacciones que puedes enviar a otros jugadores durante la "
+"batalla."
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1_SUBTEXT"
+msgstr "Las reacciones no se consumen en batalla."
 
 msgid "IDS_MODAL_WINDOW_ESCAPE_TO_PORTAL_RESULTS_TITLE"
 msgstr "Resultado de la incursión"
@@ -52637,9 +53069,6 @@ msgstr "¡Lo has bordado!"
 
 msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_EVALUATION_TITLE_7"
 msgstr "Tu barco ha quedado destruido."
-
-msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_REWARD_TITLE"
-msgstr "Tu recompensa después de la batalla:"
 
 msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_TITLE"
 msgstr "Tu puntuación"
@@ -54524,6 +54953,21 @@ msgstr ""
 "La bandera neerlandesa es una de las enseñas tricolor más antiguas "
 "que se siguen usando."
 
+msgid "IDS_NAVAL_FLAG_NORTH_KOREA"
+msgstr "Armada de la RPDC"
+
+msgid "IDS_NAVAL_FLAG_NORTH_KOREA_DESCRIPTION"
+msgstr ""
+"Los buques de guerra de la Armada del Ejército Popular de Corea portan una "
+"bandera que difiere tanto de la nacional como del estandarte de este cuerpo "
+"militar. La tela roja representa el patriotismo y el espíritu de combate. En"
+" su centro, la imagen de la sagrada montaña Paektusan, rodeada por los "
+"colores de la bandera de la República Popular Democrática de Corea en un "
+"resplandor de rayos solares y coronada por una estrella roja, símbolo de las"
+" tradiciones revolucionarias. Los colores azul y blanco significan la pureza"
+" de los ideales en el afán de avanzar por la victoria de la independencia y "
+"el socialismo."
+
 msgid "IDS_NAVAL_FLAG_NORWAY"
 msgstr "Armada Real noruega"
 
@@ -55940,31 +56384,17 @@ msgstr "TODAS LAS MISIONES"
 msgid "IDS_NEWBIE_QUESTS_FULL_LIST_HEADER"
 msgstr "Todas las misiones"
 
-msgid "IDS_NEWBIE_QUESTS_HEADER"
-msgstr "Cursos navales"
-
 msgid "IDS_NEWBIE_QUESTS_RECEIVED_COLON"
 msgstr "Recompensa recibida:"
 
 msgid "IDS_NEWBIE_QUESTS_RECEIVED_TOOLTIP_COLON"
 msgstr "Recompensa recibida:"
 
-msgid "IDS_NEWBIE_QUESTS_RETURN_REWARD_DESC"
-msgstr ""
-"Completa las tareas para recuperar tus habilidades de combate y volver "
-"cuanto antes al mundo de las batallas navales. Al finalizar los cursos, "
-"¡recibirás una valiosa recompensa!"
-
 msgid "IDS_NEWBIE_QUESTS_REWARD_COLON"
 msgstr "Recompensa al finalizar:"
 
 msgid "IDS_NEWBIE_QUESTS_REWARD_TOOLTIP_COLON"
 msgstr "Recompensa de finalización:"
-
-msgid "IDS_NEWBIE_QUESTS_SHIP_REWARD_DESC"
-msgstr ""
-"Completa tareas que te ayudarán a familiarizarte con el mundo de las "
-"batallas navales. Al finalizar el curso, ¡recibirás un barco nuevo!"
 
 msgid "IDS_NEWBIE_QUESTS_START_TIP_CHAIN_BUTTON"
 msgstr "VER CONSEJOS"
@@ -56003,22 +56433,28 @@ msgstr "Nivel actual:"
 msgid "IDS_NEWBIE_QUEST_DONE_TASKS_COUNT"
 msgstr "Misiones completadas"
 
-msgid "IDS_NEWBIE_QUEST_ICON_HINT_BATTLE_DESC"
+msgid "IDS_NEWBIE_QUEST_ICON_HINT_BATTLE"
 msgstr ""
-"Tareas que se completan en batalla. Completándolas, podrás perfeccionar tus "
-"habilidades de control del barco, puntería y destreza táctica."
+"Tareas que se completan en batallas. Al completarlas, podrás mejorar tus "
+"habilidades de control del barco, tu puntería y tu pericia táctica."
 
-msgid "IDS_NEWBIE_QUEST_ICON_HINT_PREPARATION_DESC"
+msgid "IDS_NEWBIE_QUEST_ICON_HINT_PREPARATION"
 msgstr ""
-"Tareas de esta categoría que se completan en el puerto. Completándolas, "
-"aprenderás a gestionar tu inventario y a preparar el barco para la batalla."
+"Las tareas de esta categoría se completan en el Puerto. Al completarlas, "
+"aprenderás a gestionar tus bienes y a preparar el barco para la batalla."
 
 msgid "IDS_NEWBIE_QUEST_NEW_TASK_ON_LEVEL"
 msgstr ""
 "Las siguientes tareas se desbloquearán en el nivel de acceso %(level)s"
 
+msgid "IDS_NEWBIE_QUEST_N_TASK_NUMBER_PINNED_TASK"
+msgstr "Tarea %(task)s"
+
 msgid "IDS_NEWBIE_QUEST_N_THRESHOLD"
 msgstr "NIVEL %(level)s:"
+
+msgid "IDS_NEWBIE_QUEST_N_THRESHOLD_PINNED_TASK"
+msgstr "Nivel %(level)s:"
 
 msgid "IDS_NEWBIE_QUEST_PREPARATION_MOTIVATOR_PIN_HINT"
 msgstr "Fijar tarea"
@@ -56031,8 +56467,8 @@ msgstr "Progreso"
 
 msgid "IDS_NEWBIE_QUEST_PROGRESSION_TOOLTIP_DESC"
 msgstr ""
-"Cada nivel de progreso contiene 5 tareas. Las recompensas por completarlas "
-"se otorgan automáticamente, ¡y la recompensa final será un barco!"
+"Completa las tareas para pasar al siguiente nivel de progreso. ¡Por superar "
+"todos los niveles recibirás una recompensa final!"
 
 msgid "IDS_NEWBIE_QUEST_PROGRESSION_TOOLTIP_HEADER"
 msgstr "Progreso"
@@ -56255,6 +56691,9 @@ msgstr "Estación 402"
 msgid "IDS_NOT_MORE_THAN"
 msgstr "no es superior a"
 
+msgid "IDS_NOT_PINNED_TASKS"
+msgstr "Otras"
+
 msgid "IDS_NOT_PURCHASED"
 msgstr "No comprado"
 
@@ -56466,6 +56905,17 @@ msgstr "Nación no asignada"
 
 msgid "IDS_NO_NEW_SYSTEM_MESSAGES"
 msgstr "No hay mensajes"
+
+msgid "IDS_NO_PINNED_CAMPAIGNS_TASKS"
+msgstr ""
+"No tienes tareas de campaña seleccionadas. Selecciona tareas para completar "
+"en la pantalla de tareas de combate y así seguir tu progreso durante la "
+"batalla."
+
+msgid "IDS_NO_PINNED_SSE_TASKS"
+msgstr ""
+"No tienes tareas prioritarias. Elige y fija algunas en la pantalla de tareas"
+" de combate para seguir tu progreso durante la batalla."
 
 msgid "IDS_NO_READY_PLAYERS_IN_OTHER_FORMATION_TOOLTIP"
 msgstr "Los jugadores del equipo enemigo no están listos para la batalla"
@@ -62949,6 +63399,9 @@ msgstr "Capacidad de penetración de los proyectiles AP"
 msgid "IDS_PARAMS_MODIFIER_ARTILLERYRELOADCOEFF"
 msgstr "Tiempo de recarga de la batería principal"
 
+msgid "IDS_PARAMS_MODIFIER_ASHERANGEBONUS"
+msgstr "Alcance del ataque aéreo (alto explosivo)"
+
 msgid "IDS_PARAMS_MODIFIER_ASMAXHEALTHCOEFF"
 msgstr "PV de los aviones de los grupos aéreos"
 
@@ -63514,6 +63967,9 @@ msgstr "Daño de los proyectiles SAP de la batería principal"
 msgid "IDS_PARAMS_MODIFIER_GMDAMAGECOEFF"
 msgstr "Daño de los proyectiles de la batería principal"
 
+msgid "IDS_PARAMS_MODIFIER_GMDRUMSHOTDELAY"
+msgstr "Tiempo de recarga de la serie de ráfagas e intervalo entre ráfagas"
+
 msgid "IDS_PARAMS_MODIFIER_GMHEAVYCRUISERCALIBERDAMAGECOEFF"
 msgstr ""
 "Daño de los proyectiles AP de la batería principal con un calibre de la "
@@ -63830,7 +64286,7 @@ msgid "IDS_PARAMS_MODIFIER_HYDROPHONEWAVERADIUS"
 msgstr "Rumbo del barco"
 
 msgid "IDS_PARAMS_MODIFIER_IGNOREPTZBONUS"
-msgstr "Ignorar la protección antitorpedos"
+msgstr "Daño de torpedos y minas al impactar en la protección antitorpedos"
 
 msgid "IDS_PARAMS_MODIFIER_INFINITEWORKHYDROPHONE"
 msgstr "Hidrófono permanente"
@@ -64503,7 +64959,7 @@ msgid "IDS_PARAMS_MODIFIER_TORPEDOVISIBILITYFACTOR"
 msgstr "Alcance de avistamiento de los torpedos por mar"
 
 msgid "IDS_PARAMS_MODIFIER_UWCOEFFBONUS"
-msgstr "Protección antitorpedos. Reducción de daño"
+msgstr "Daño recibido de torpedos que impactan en la protección antitorpedos"
 
 msgid "IDS_PARAMS_MODIFIER_UWSOURCEDMGREDUCTION"
 msgstr "Daño recibido por torpedos, minas y cargas de profundidad"
@@ -64555,6 +65011,9 @@ msgstr "Alcance de avistamiento del barco"
 
 msgid "IDS_PARAMS_MODIFIER_VISIBILITYFACTORBYPLANE"
 msgstr "Alcance de avistamiento por aire"
+
+msgid "IDS_PARAMS_MODIFIER_VISIBILITYFACTORINSMOKE"
+msgstr "Detectabilidad en humo"
 
 msgid "IDS_PARAMS_MODIFIER_VISIONDIST"
 msgstr "Alcance de detección"
@@ -79739,6 +80198,15 @@ msgstr "Criaturas Oscuras"
 msgid "IDS_PCEC163_LEGACY_CAMO"
 msgstr "Máscara de criminal"
 
+msgid "IDS_PCEC500_STARTINGCAMO_TEMPLATE"
+msgstr "Plantilla"
+
+msgid "IDS_PCEC501_COMMONCAMO_TEMPLATE"
+msgstr "Plantilla"
+
+msgid "IDS_PCEC502_SUPERTESTCAMO_TEMPLATE"
+msgstr "Plantilla"
+
 msgid "IDS_PCEC990_TRIALS_BUDENY"
 msgstr "Objetivo"
 
@@ -87427,6 +87895,33 @@ msgstr ""
 "principio fundamental — «El ejército en primer lugar» — proclama el papel "
 "predominante de las fuerzas armadas en la vida estatal y social del país."
 
+msgid "IDS_PCEE857_QINGDI_FLAG"
+msgstr "Qingdi"
+
+msgid "IDS_PCEE857_QINGDI_FLAG_DESCRIPTION"
+msgstr ""
+"El ideograma «hong» designa el color rojo, que en la cultura china simboliza"
+" la felicidad, la buena suerte y la prosperidad. El rojo está estrechamente "
+"ligado a la celebración del Año Nuevo chino: las casas y las calles se "
+"decoran con adornos de papel de este color, y en los sobres rojos hongbao se"
+" mete dinero para desear a los allegados bienestar en el año entrante."
+
+msgid "IDS_PCEE858_EU_CA_FLAG"
+msgstr "Unión entre Suecia y Noruega"
+
+msgid "IDS_PCEE858_EU_CA_FLAG_DESCRIPTION"
+msgstr ""
+"La unión entre Suecia y Noruega, que reunió a dos reinos bajo el poder de un"
+" mismo monarca, existió de 1814 a 1905. En 1844 la unión adoptó su propia "
+"bandera, en la que se combinaban los colores de las banderas de ambos "
+"estados. Se utilizaba como bandera de proa en los buques de guerra y también"
+" figuraba en el cantón de las banderas de Suecia y Noruega."
+
+msgid "IDS_PCEE858_EU_CA_FLAG_EXTRA_DESCRIPTION"
+msgstr ""
+"Para celebrar la llegada de los cruceros europeos en acceso anticipado en la"
+" actualización 27.1."
+
 msgid "IDS_PCEE859_HARALD_HARDRADE_FLAG"
 msgstr "HNoMS Harald Hardråde"
 
@@ -87478,6 +87973,17 @@ msgstr ""
 "Mikasa, buque insignia de la Flota Combinada durante la guerra ruso-"
 "japonesa."
 
+msgid "IDS_PCEE865_ANSHAN_FLAG"
+msgstr "Anshan"
+
+msgid "IDS_PCEE865_ANSHAN_FLAG_DESCRIPTION"
+msgstr ""
+"En 1954 se instituyó en la República Popular China la medalla «al Mérito "
+"Militar», un reconocimiento a los méritos de los combatientes del Ejército "
+"Popular de Liberación de China (EPL) en la lucha por la libertad y la "
+"independencia del país. Recibieron esta medalla todo el personal del EPL, "
+"los asesores militares de la URSS y también los oficiales de la Armada."
+
 msgid "IDS_PCEE866_BEATTY_FLAG"
 msgstr "HMS Beatty"
 
@@ -87501,6 +88007,17 @@ msgstr ""
 "condestable, comandante en jefe del ejército. El escudo de armas de la "
 "familia du Guesclin lucía un águila bicéfala negra atravesada por una banda "
 "roja."
+
+msgid "IDS_PCEE873_HIJIRI_FLAG"
+msgstr "Hijiri"
+
+msgid "IDS_PCEE873_HIJIRI_FLAG_DESCRIPTION"
+msgstr ""
+"En el año 708 se descubrió en la región de Chichibu el primer yacimiento de "
+"cobre de las islas japonesas. Al mismo tiempo que comenzaba la extracción "
+"del metal y la acuñación de las primeras monedas, se construyó cerca de la "
+"mina el templo Hijiri, para rendir culto a las deidades que habían otorgado "
+"la riqueza al país."
 
 msgid "IDS_PCEE998_SECRETSANTA_2"
 msgstr "Papá Noel 2016"
@@ -106300,8 +106817,29 @@ msgstr "Pyotr Velikiy"
 msgid "IDS_PFAB501_BEARN_STOCK"
 msgstr "Levasseur PL.108 "
 
+msgid "IDS_PFAB502_JOFFRE_TB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAB701_TONNERE_TB"
+msgstr "Bloch MB.175T"
+
+msgid "IDS_PFAB911_FOUDRE_TB"
+msgstr "S.O.8000 Narval"
+
 msgid "IDS_PFAD501_BEARN_STOCK"
 msgstr "Vought V-156F"
+
+msgid "IDS_PFAD502_JOFFRE_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAD503_JOFFRE_PATROL_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAD701_TONNERE_DB"
+msgstr "Bloch MB.170 B3"
+
+msgid "IDS_PFAD702_TONNERRE_PATROL_DB"
+msgstr "Bloch MB.170 B3"
 
 msgid "IDS_PFAD901_ASW_T6"
 msgstr "Br.521 Bizerte"
@@ -106321,6 +106859,18 @@ msgstr "LeO H-470"
 msgid "IDS_PFAD907_ASW_T6_CV"
 msgstr "Br.521 Bizerte"
 
+msgid "IDS_PFAD908_ASW_T8_CV"
+msgstr "Bloch MB.170 B.3"
+
+msgid "IDS_PFAD909_ASW_T10_CV"
+msgstr "Br.521 Bizerte"
+
+msgid "IDS_PFAD911_FOUDRE_DB"
+msgstr "SNCAC NC.1070"
+
+msgid "IDS_PFAD921_FOUDRE_PATROL_DB"
+msgstr "SNCAC NC.1070"
+
 msgid "IDS_PFAF001_HD780"
 msgstr "Dewoitine HD.780"
 
@@ -106338,6 +106888,24 @@ msgstr "Bloch MB.157"
 
 msgid "IDS_PFAF501_BEARN_STOCK"
 msgstr "Dewoitine D.373"
+
+msgid "IDS_PFAF504_JOFFRE_PATROL_FIGHTER"
+msgstr "Dewoitine D.790"
+
+msgid "IDS_PFAF505_JOFFRE_SUPP_INTERCEPTOR"
+msgstr "Dewoitine D.790"
+
+msgid "IDS_PFAF711_TONERRE_PATROL_FIGHTER"
+msgstr "Dewoitine D.551"
+
+msgid "IDS_PFAF721_TONNERRE_SUPP_INTERCEPTOR"
+msgstr "Dewoitine D.551"
+
+msgid "IDS_PFAF921_FOUDRE_PATROL_FIGHTER"
+msgstr "SNCASE SE.580"
+
+msgid "IDS_PFAF931_FOUDRE_SUPP_INTERCEPTOR"
+msgstr "SNCASE SE.580"
 
 msgid "IDS_PFAL501_BEARN_STOCK"
 msgstr "Vought V-156F"
@@ -107343,6 +107911,27 @@ msgstr "305 mm HE OEA Mle 1910 mod.1"
 msgid "IDS_PFPB001_BEARN_STOCK"
 msgstr "AP 500-kg G.P. Mle 1930"
 
+msgid "IDS_PFPB002_GP50"
+msgstr "50-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB003_GP100"
+msgstr "100-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB004_GP500"
+msgstr "500-kg G.P. Mle 1930 perforante"
+
+msgid "IDS_PFPB005_TYPE_M_720KG"
+msgstr "720-kg Type M perforante"
+
+msgid "IDS_PFPB006_GP50_HE"
+msgstr "50-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB007_GP500_HE"
+msgstr "500-kg G.P. Mle 1930 explosive"
+
+msgid "IDS_PFPB008_TYPE_M_720KG_HE"
+msgstr "720-kg Type M explosive"
+
 msgid "IDS_PFPD100_DEPTH_113KG"
 msgstr "250 lb. Bomb Mk VIII"
 
@@ -107364,8 +107953,20 @@ msgstr "Bomba Mk 55 de 650 lb."
 msgid "IDS_PFPD106_DEPTH_CV_6"
 msgstr "Bomba Mk VIII de 100 lb."
 
+msgid "IDS_PFPD107_DEPTH_CV_T8"
+msgstr "500-kg G.P. Mle 1930"
+
+msgid "IDS_PFPD108_DEPTH_CV_T10"
+msgstr "720-kg Type M"
+
 msgid "IDS_PFPR001_BEARN_STOCK"
 msgstr "RP3 25lb"
+
+msgid "IDS_PFPR002_RP3_18LB_HE_MK1"
+msgstr "PdR-3 18 lb Mle 1"
+
+msgid "IDS_PFPR003_RP3_60LB_HE_NO1_MK1"
+msgstr "PdR-3 60 lb No1 Mle 1"
 
 msgid "IDS_PFPS001_BEARN_STOCK"
 msgstr "500-kg G.P. Mle 1930"
@@ -107468,6 +108069,92 @@ msgstr "Torped M1947 mod 3"
 
 msgid "IDS_PFPT034_DUGUESCLIN"
 msgstr "550 mm 23DT"
+
+msgid "IDS_PFPT035_M26DAC"
+msgstr "400 mm M26DAC"
+
+msgid "IDS_PFPT036_M26DA"
+msgstr "400 mm M26DA"
+
+msgid "IDS_PFSA106"
+msgstr "Joffre"
+
+msgid "IDS_PFSA106_DESCR"
+msgstr ""
+"<p>El único portaaviones de la flota francesa, el Béarn, se caracterizaba "
+"por una baja velocidad que resultaba insuficiente para operar junto a los "
+"modernos acorazados de las clases Dunkerque y Richelieu. En 1936 comenzó el "
+"diseño de un nuevo portaaviones rápido para la Marina francesa. Se planeaba "
+"dotarlo de una planta motriz similar a la que se desarrollaba para los "
+"cruceros de la clase De Grasse.</p><p class=\"p_spacing\"> </p><p>El Joffre,"
+" primero de los dos buques de la serie, se puso en grada el 18 de noviembre "
+"de 1938 en el astillero de Saint-Nazaire. En 1940, tras la capitulación de "
+"Francia, la construcción del buque se suspendió. Durante y después de la "
+"Segunda Guerra Mundial se propusieron proyectos para completar el "
+"portaaviones, pero ninguno se llevó a cabo.</p>"
+
+msgid "IDS_PFSA106_FULL"
+msgstr "Joffre"
+
+msgid "IDS_PFSA106_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA106_YEAR"
+msgstr "1938"
+
+msgid "IDS_PFSA108"
+msgstr "Tonnerre"
+
+msgid "IDS_PFSA108_DESCR"
+msgstr ""
+"<p>Tras el final de la Segunda Guerra Mundial, Francia tuvo que crear "
+"prácticamente de cero su Armada. Una de las prioridades de su desarrollo fue"
+" la construcción de portaaviones, cuya eficacia quedó confirmada durante la "
+"guerra.</p><p class=\"p_spacing\"> </p><p>Entre las primeras propuestas se "
+"estudió completar el portaaviones Joffre, puesto en grada antes de la "
+"guerra, pero con una profunda revisión del proyecto original. Se elaboraron "
+"dos variantes de modificación. Preveían aumentar las reservas de combustible"
+" de aviación, cambiar la disposición de los hangares y de los ascensores de "
+"aeronaves, así como reforzar el armamento antiaéreo.</p>"
+
+msgid "IDS_PFSA108_FULL"
+msgstr "Tonnerre"
+
+msgid "IDS_PFSA108_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA108_YEAR"
+msgstr "1945"
+
+msgid "IDS_PFSA110"
+msgstr "Foudre"
+
+msgid "IDS_PFSA110_DESCR"
+msgstr ""
+"<p>Tras el final de la Segunda Guerra Mundial, Francia tuvo que recrear "
+"prácticamente su flota. En los nuevos planes de desarrollo de la Armada se "
+"concedía un lugar especial a los portaaviones, que habían demostrado su "
+"eficacia durante la guerra.</p><p class=\"p_spacing\"> </p><p>En 1943 se "
+"propuso la idea de convertir en portaaviones el acorazado sin terminar Jean "
+"Bart, que había pasado al control de las fuerzas de la Francia Libre. Sin "
+"embargo, la falta de recursos obligó a renunciar a estos planes. En 1945 se "
+"retomó el proyecto: la conversión estaba valorada en 3,5-5 mil millones de "
+"francos y debía llevar entre tres y cinco años.</p><p class=\"p_spacing\"> "
+"</p><p>No obstante, el estado de la economía francesa de la posguerra y las "
+"limitadas capacidades de la construcción naval hacían el proyecto difícil de"
+" realizar. Además, el nuevo portaaviones sería inferior a los buques "
+"británicos y estadounidenses contemporáneos en cuanto al tamaño de su grupo "
+"aéreo. Al final se renunció a la conversión, y el Jean Bart se completó "
+"según el proyecto original con ligeras modificaciones.</p>"
+
+msgid "IDS_PFSA110_FULL"
+msgstr "Foudre"
+
+msgid "IDS_PFSA110_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA110_YEAR"
+msgstr "1945"
 
 msgid "IDS_PFSA506"
 msgstr "Béarn"
@@ -109583,8 +110270,26 @@ msgstr "431 mm/50 Mle 1940 en una torreta"
 msgid "IDS_PFUA991_C10_ART_STOCK"
 msgstr "240 mm/55 Schneider Mle 1930 en una torreta"
 
+msgid "IDS_PFUB531_CV6_TB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFUB720_CV8_TB"
+msgstr "Bloch MB.175T"
+
+msgid "IDS_PFUB920_CV10_TB"
+msgstr "S.O.8000 Narval"
+
 msgid "IDS_PFUD501_DB_BEARN"
 msgstr "Vought V-156F"
+
+msgid "IDS_PFUD531_CV6_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFUD720_CV8_DB"
+msgstr "Bloch MB.170 B3"
+
+msgid "IDS_PFUD920_CV10_DB"
+msgstr "SNCAC NC.1070"
 
 msgid "IDS_PFUE001_C1_ENG_STOCK"
 msgstr "Propulsión: 3200 CV"
@@ -109676,6 +110381,9 @@ msgstr "Propulsión: 110 000 CV"
 msgid "IDS_PFUE522_ENG_AIGLE"
 msgstr "Propulsión: 68 000 CV"
 
+msgid "IDS_PFUE531_CV6_ENG"
+msgstr "Propulsión: 125 000 CV"
+
 msgid "IDS_PFUE601_C7_ENG_STOCK"
 msgstr "Propulsión: 84 000 CV"
 
@@ -109741,6 +110449,9 @@ msgstr "Propulsión: 86 433 CV"
 
 msgid "IDS_PFUE715_ENG_TST_TERRIBLE"
 msgstr "Propulsión: 86 433 CV"
+
+msgid "IDS_PFUE720_CV8_ENG"
+msgstr "Propulsión: 141 000 CV"
 
 msgid "IDS_PFUE801_C9_ENG_STOCK"
 msgstr "Propulsión: 120 000 CV"
@@ -109841,6 +110552,9 @@ msgstr "Propulsión: 240 000 CV"
 msgid "IDS_PFUE919_ENG_DUGUESCLIN"
 msgstr "Propulsión: 132 000 CV"
 
+msgid "IDS_PFUE920_CV10_ENG"
+msgstr "Propulsión: 178 000 CV"
+
 msgid "IDS_PFUE930_C11_ENG_STOCK"
 msgstr "Propulsión: 220 000 CV"
 
@@ -109852,6 +110566,15 @@ msgstr "Propulsión: 220 000 CV"
 
 msgid "IDS_PFUF501_FC1_BEARN"
 msgstr "Contrôle de vol Mle 6"
+
+msgid "IDS_PFUF531_CV6_FC"
+msgstr "Contrôle de vol Mle 6"
+
+msgid "IDS_PFUF720_CV8_FC"
+msgstr "Contrôle de vol Mle 8"
+
+msgid "IDS_PFUF920_CV10_FC"
+msgstr "Contrôle de vol Mle 10"
 
 msgid "IDS_PFUH001_C1_HULL_A"
 msgstr "Bougainville (A)"
@@ -109973,6 +110696,9 @@ msgstr "Normandie (A)"
 msgid "IDS_PFUH522_B6_HULL_B"
 msgstr "Normandie (B)"
 
+msgid "IDS_PFUH531_CV6_HULL"
+msgstr "Joffre"
+
 msgid "IDS_PFUH601_C7_HULL_A"
 msgstr "Algérie (A)"
 
@@ -110053,6 +110779,9 @@ msgstr "L'Africaine"
 
 msgid "IDS_PFUH718_HULL_BLACK_GASCOGNE"
 msgstr "Gascogne B."
+
+msgid "IDS_PFUH720_CV8_HULL"
+msgstr "Tonnerre"
 
 msgid "IDS_PFUH801_C9_HULL_A"
 msgstr "Saint-Louis (A)"
@@ -110161,6 +110890,9 @@ msgstr "La Rochelle"
 
 msgid "IDS_PFUH919_DUGUESCLIN"
 msgstr "Duguesclin"
+
+msgid "IDS_PFUH920_CV10_HULL"
+msgstr "Foudre"
 
 msgid "IDS_PFUH930_C11_HULL_STOCK"
 msgstr "Condé"
@@ -120004,6 +120736,9 @@ msgstr "Pitido del sonar ancho"
 msgid "IDS_PINGER_WAVE_WIDTH_LOW"
 msgstr "Pitido del sonar estrecho"
 
+msgid "IDS_PINNED_TASKS"
+msgstr "Prioritarias"
+
 msgid "IDS_PIPA002_152MM_53_HE_DUCA"
 msgstr "152 mm proiettili HE"
 
@@ -124179,6 +124914,12 @@ msgstr "356 mm/45 Tipo año 41 en una torreta gemela"
 msgid "IDS_PJGM243_406MM_52_MK_5_16_QUADRUPLE"
 msgstr "406 mm/52 en una montura MK-5-16"
 
+msgid "IDS_PJGM251_203MM_50_TRIPLE"
+msgstr "203 mm/50 Tipo tercer año N.o 2 en una torreta triple"
+
+msgid "IDS_PJGM252_203MM_50_TRIPLE_RF"
+msgstr "203 mm/50 Tipo tercer año N.o 2 en una torreta triple"
+
 msgid "IDS_PJGM538_5IN54_MK16"
 msgstr "127 mm/54 Mk.16 en una montura Mk.39"
 
@@ -125055,6 +125796,12 @@ msgstr "457 mm AP/APC Tipo 91"
 msgid "IDS_PJPA188_457MM_HE_HAKUSAN"
 msgstr "457 mm HE Tipo 0"
 
+msgid "IDS_PJPA189_203MM_HE_HIJIRI"
+msgstr "203 mm HE Tipo 0"
+
+msgid "IDS_PJPA190_203MM_AP_HIJIRI"
+msgstr "203 mm AP Tipo 91"
+
 msgid "IDS_PJPA301_SHELL_305MM_AP_850LBS_SAND"
 msgstr "305 mm AP 850 lb mod.1"
 
@@ -125545,6 +126292,12 @@ msgid "IDS_PJPT070_I2_SUB"
 msgstr "Type95 mod. 5"
 
 msgid "IDS_PJPT071_CHOKAI"
+msgstr "Type93"
+
+msgid "IDS_PJPT072_HIJIRI"
+msgstr "Type93 mod. 3"
+
+msgid "IDS_PJPT073_HIJIRI_2"
 msgstr "Type93"
 
 msgid "IDS_PJPT104_HOSHO_STOCK"
@@ -128264,6 +129017,33 @@ msgstr "1"
 msgid "IDS_PJSC530_YEAR"
 msgstr "1944"
 
+msgid "IDS_PJSC539"
+msgstr "Hijiri"
+
+msgid "IDS_PJSC539_DESCR"
+msgstr ""
+"<p>Durante la Primera Guerra Mundial, el ingeniero naval Yuzuru Hiraga "
+"desarrolló el proyecto de un crucero ligero X con un desplazamiento de "
+"11 000 t y un armamento de tres o cuatro cañones de 305 mm en montajes "
+"individuales. Por su concepto, el buque recordaba a los bocetos de cruceros "
+"exploradores estadounidenses desarrollados aproximadamente en la misma "
+"época.</p><p class=\"p_spacing\"> </p><p>A principios de la década de 1920, "
+"el proyecto se rehízo como un crucero pesado con nueve cañones de 203 mm en "
+"tres torretas, además de nuevos cañones universales y tubos lanzatorpedos. "
+"Se planeaba que el buque operara junto a los destructores de la clase "
+"Fubuki. Sin embargo, el proyecto no se llevó a cabo: en lugar de construir "
+"un nuevo crucero, la Armada japonesa decidió reforzar el armamento de los "
+"buques de la clase Furutaka que ya estaban en construcción.</p>"
+
+msgid "IDS_PJSC539_FULL"
+msgstr "Hijiri"
+
+msgid "IDS_PJSC539_NUMBER"
+msgstr "1"
+
+msgid "IDS_PJSC539_YEAR"
+msgstr "1922"
+
 msgid "IDS_PJSC540"
 msgstr "Chikugo"
 
@@ -130188,6 +130968,9 @@ msgstr "410 mm/50 10th Year Type Mod.A en una torreta triple"
 msgid "IDS_PJUA821_C9_ART_STOCK"
 msgstr "203 mm/50 Tipo tercer año N.o 2 en una torreta Modelo E"
 
+msgid "IDS_PJUA829_ART_HIJIRI"
+msgstr "203 mm/50 Tipo tercer año N.o 2 en una torreta triple"
+
 msgid "IDS_PJUA831_D9_ART_STOCK"
 msgstr "127 mm/50 Tipo tercer año en una montura Tipo C"
 
@@ -131021,6 +131804,9 @@ msgstr "Propulsión: 135 000 CV"
 
 msgid "IDS_PJUE822_B9_ENG_STOCK"
 msgstr "Propulsión: 132 000 CV"
+
+msgid "IDS_PJUE829_ENG_HIJIRI"
+msgstr "Propulsión: 137 500 CV"
 
 msgid "IDS_PJUE831_C9_ENG_STOCK"
 msgstr "Propulsión: 152 000 CV"
@@ -131903,6 +132689,9 @@ msgstr "Taihō (A)"
 msgid "IDS_PJUH822_TAIHO_1945"
 msgstr "Taihō (B)"
 
+msgid "IDS_PJUH829_HULL_HIJIRI"
+msgstr "Hijiri"
+
 msgid "IDS_PJUH831_IZUMO_1938"
 msgstr "Izumo (A)"
 
@@ -132702,6 +133491,9 @@ msgstr "Type9"
 msgid "IDS_PJUS828_SUO_RARE_BEAST_BATTLESHIP"
 msgstr "Type8"
 
+msgid "IDS_PJUS829_SUO_HIJIRI"
+msgstr "Type9"
+
 msgid "IDS_PJUS831_SUO"
 msgstr "Type9 mod. 1"
 
@@ -133166,6 +133958,9 @@ msgstr "Type90 mod. 1"
 
 msgid "IDS_PJUT819_TORP_HAKUSAN"
 msgstr "Type8 mod. 1"
+
+msgid "IDS_PJUT829_TORP_HIJIRI"
+msgstr "Type93"
 
 msgid "IDS_PJUT901_D10_TORP_STOCK"
 msgstr "Tipo 93"
@@ -148116,6 +148911,12 @@ msgstr "Pintura de guerra"
 msgid "IDS_PWES400_TORDENSKJOLD_HOUND"
 msgstr "Sabueso"
 
+msgid "IDS_PWES401_LOCHNESS_EA"
+msgstr "Aguas oscuras"
+
+msgid "IDS_PWES402_JOTUN_EA"
+msgstr "Cueva del trol"
+
 msgid "IDS_PWES500_HALLAND_NY23"
 msgstr "Remolinos de plata"
 
@@ -148814,20 +149615,21 @@ msgstr "Viribus Unitis"
 
 msgid "IDS_PWSB504_DESCR"
 msgstr ""
-"La carrera naval entre Italia y Austria-Hungría, la cual se llevaba librando"
-" desde mediados del siglo XIX, llegó a su punto más álgido antes de la "
-"I Guerra Mundial. En respuesta a la construcción de los acorazados de clase "
-"Radezky, Italia empezó a construir el dreadnought Dante Alighieri, el cual "
-"fue superior a todos los demás barcos austriacos. Este hecho requería una "
-"respuesta simétrica. Entre los proyectos preliminares presentados, el más "
-"prometedor era una variante con una batería principal de 12 cañones montados"
-" en cuatro torretas triples. En 1910, se puso en grada el primer acorazado "
-"de un tipo nuevo: el Viribus Unitis. Cuando entró en servicio en 1912, "
-"se convirtió en el buque insignia de la Armada y en el acorazado más "
-"poderoso de las aguas mediterráneas. Justo al final de la guerra, el día 1 "
-"de noviembre de 1918, cuando el Viribus Unitis ya se estaba preparando para "
-"ser transferido a la Armada del Reino de los Serbios, Croatas y Eslovenos, "
-"Italia lo hundió."
+"<p>La rivalidad naval entre Italia y Austria-Hungría alcanzó su punto máximo"
+" en vísperas de la Primera Guerra Mundial. En respuesta a la construcción "
+"del acorazado italiano Dante Alighieri, que superaba a los buques austriacos"
+" en potencia de fuego, Austria-Hungría comenzó a desarrollar sus propios "
+"acorazados de nuevo tipo. En 1909 se eligió un proyecto con doce cañones de "
+"calibre principal en cuatro torretas y, ya al año siguiente, en Trieste se "
+"puso en grada el primer buque de la serie: el Viribus Unitis.</p><p "
+"class=\"p_spacing\"> </p><p>Tras entrar en servicio en 1912, se convirtió en"
+" el buque insignia de la flota austrohúngara. Antes de la Primera Guerra "
+"Mundial, el acorazado transportó a Trieste los restos mortales del "
+"archiduque Francisco Fernando y su esposa. Durante la guerra, el buque "
+"permaneció principalmente en la base de Pola, saliendo ocasionalmente al mar"
+" para ejercicios de tiro. El 1 de noviembre de 1918, en vísperas de su "
+"entrega a la flota del Reino de los Serbios, Croatas y Eslovenos, el Viribus"
+" Unitis fue hundido por nadadores de combate italianos.</p>"
 
 msgid "IDS_PWSB504_FULL"
 msgstr "Viribus Unitis"
@@ -148843,12 +149645,17 @@ msgstr "Karl XIV Johan"
 
 msgid "IDS_PWSB509_DESCR"
 msgstr ""
-"Según el Tratado de Versalles, la Armada alemana no podía tener barcos de "
-"más de 10 000 toneladas de desplazamiento. Sin embargo, tras la Primera "
-"Guerra Mundial, a Alemania le quedaron varios centenares de barcos sin "
-"terminar, algunos de los cuales se completaron y se vendieron al extranjero."
-" Suecia, interesada en reforzar sus fuerzas navales, pudo considerar la "
-"posibilidad de adquirir y completar un acorazado alemán."
+"<p>Según las condiciones del Tratado de Versalles, Alemania no podía tener "
+"en su propia flota buques con un desplazamiento superior a 10 000 t. Sin "
+"embargo, estas restricciones no se aplicaban a la construcción de buques en "
+"astilleros alemanes para otros países.</p><p class=\"p_spacing\"> "
+"</p><p>Tras la Primera Guerra Mundial, en Alemania quedaron varios cientos "
+"de buques que no habían sido terminados al final de la guerra. Algunos de "
+"ellos fueron posteriormente completados y vendidos al extranjero.</p><p "
+"class=\"p_spacing\"> </p><p>Uno de los posibles clientes podía ser Suecia, "
+"que buscaba formas de reforzar su flota y consideraba la posibilidad de "
+"adquirir acorazados en el extranjero. Uno de los acorazados alemanes podría "
+"haber servido como base para tal proyecto.</p>"
 
 msgid "IDS_PWSB509_FULL"
 msgstr "Karl XIV Johan"
@@ -148896,18 +149703,18 @@ msgstr "Gryf"
 
 msgid "IDS_PWSC101_DESCR"
 msgstr ""
-"A principios de la década de 1930, la Armada polaca sucumbió a la tendencia "
-"de construir grandes buques minadores que podían operar de forma "
-"independiente. La idea era que el barco tuviera un armamento equivalente al "
-"de un destructor y que sirviera como barco de entrenamiento en tiempo de "
-"paz. Su nuevo buque minador se puso en grada en 1934, se botó 2 años más "
-"tarde y entró en servicio en 1938. En el caso de que se produjeran "
-"hostilidades, el Gryf tenía la misión de desplegar un banco de minas para "
-"proteger Gdynia, el único puerto marítimo polaco, de un asalto anfibio. El 1"
-" de septiembre de 1939, el primer día de la II Guerra Mundial, un ataque "
-"aéreo dañó el barco y, dos días después, sufrió el fuego de artillería de "
-"destructores alemanes y otro ataque aéreo. Tras recibir varios golpes de "
-"bombas aéreas, se hundió."
+"<p>A principios de la década de 1930, la flota polaca siguió la tendencia "
+"europea hacia la construcción de grandes minadores capaces de actuar de "
+"forma independiente. El buque debía contar con un armamento no inferior al "
+"de un destructor y, en tiempo de paz, utilizarse para la formación de "
+"cadetes.</p><p class=\"p_spacing\"> </p><p>El Gryf fue construido en un "
+"astillero francés en El Havre. Según los planes iniciales, en caso de guerra"
+" con Alemania o la URSS, el buque debía colocar campos de minas para "
+"proteger el principal puerto polaco de Gdynia de un desembarco marítimo. Sin"
+" embargo, ya en los primeros días de la Segunda Guerra Mundial, el Gryf "
+"sufrió ataques de la aviación y los destructores alemanes. El 3 de "
+"septiembre de 1939, tras varios impactos de bombas aéreas, el buque se "
+"hundió en el puerto de Hel.</p>"
 
 msgid "IDS_PWSC101_FULL"
 msgstr "Gryf"
@@ -149029,12 +149836,19 @@ msgstr "Vestfold"
 
 msgid "IDS_PWSC109_DESCR"
 msgstr ""
-"En 1940–1941, la Armada sueca estaba desarrollando buques de artillería "
-"armados con seis cañones de la batería principal en tres torretas. El "
-"perfeccionamiento posterior del proyecto de 1941 se habría orientado a "
-"aumentar la protección blindada y reforzar la artillería antiaérea, lo que "
-"habría conllevado un aumento de las dimensiones lineales y, por "
-"consiguiente, una reconfiguración de la planta motriz del buque."
+"<p>En vísperas de la Segunda Guerra Mundial, Noruega aprobó un programa de "
+"expansión de la flota, pero la invasión alemana y la posterior ocupación del"
+" país impidieron llevarlo a cabo.</p><p class=\"p_spacing\"> </p><p>Tras la "
+"guerra, Noruega comenzó a reconstruir sus fuerzas navales y en 1949 se unió "
+"a la OTAN. Las tareas principales de la flota pasaron a ser la protección de"
+" las aguas costeras, la lucha contra los submarinos y la oposición a "
+"posibles desembarcos soviéticos. La base de la Armada eran los "
+"submarinos.</p><p class=\"p_spacing\"> </p><p>Si Noruega también se hubiera "
+"orientado hacia las operaciones lejos de la costa, su flota podría haberse "
+"reforzado con cruceros. Para el servicio en las aguas del norte, una opción "
+"adecuada habría sido un moderno buque sueco, que respondía mejor a las "
+"tareas y exigencias de la flota noruega que los buques estadounidenses o "
+"británicos.</p>"
 
 msgid "IDS_PWSC109_FULL"
 msgstr "Vestfold"
@@ -149096,18 +149910,19 @@ msgstr "Elli"
 
 msgid "IDS_PWSC506_DESCR"
 msgstr ""
-"El crucero Eugenio di Savoia se puso en grada en el astillero Ansaldo de "
-"Génova en julio de 1933 y entró en servicio en enero de 1936. El crucero "
-"destacó por participar en el bloqueo de la República española y "
-"circunnavegar el mundo. Durante la II Guerra Mundial, el barco participó "
-"activamente en operaciones militares en el Mediterráneo, como en la batalla "
-"de Calabria y en ataques a convoyes malteses. A finales de 1942, la aviación"
-" estadounidense dañó el crucero y, tras la rendición de Italia, se empleó "
-"como barco de entrenamiento. En 1951, el Eugenio di Savoia se transfirió a "
-"Grecia y allí, bajo el nombre de Elli, se convirtió en el buque insignia de "
-"la Armada Real griega y en el cuartel general del comandante de la Armada. "
-"Desde 1952 hasta 1958, el rey de Grecia usó el crucero para sus visitas "
-"oficiales."
+"<p>El Eugenio di Savoia, un crucero italiano de la clase Duca d'Aosta, se "
+"puso en grada en Génova en 1936. En 1937 participó en el bloqueo de la "
+"República Española y, en 1938-39, realizó una vuelta al mundo junto con su "
+"gemelo.</p><p class=\"p_spacing\"> </p><p>Durante la Segunda Guerra Mundial,"
+" el buque participó activamente en las operaciones militares del mar "
+"Mediterráneo: tomó parte en la batalla de Punta Stilo y en las operaciones "
+"contra los convoyes británicos con destino a Malta. A finales de 1942 sufrió"
+" daños a causa de la aviación estadounidense y, tras la capitulación de "
+"Italia, se utilizó como buque de entrenamiento.</p><p class=\"p_spacing\"> "
+"</p><p>En 1950, el crucero fue entregado a Grecia como parte de las "
+"reparaciones. Con el nombre de Elli se convirtió en el buque insignia de la "
+"flota griega y, entre 1952 y 1958, se utilizó para los viajes oficiales del "
+"rey griego.</p>"
 
 msgid "IDS_PWSC506_FULL"
 msgstr "Elli"
@@ -149199,18 +150014,17 @@ msgstr "Tátra"
 
 msgid "IDS_PWSD102_DESCR"
 msgstr ""
-"Hacia finales de la primera década del siglo XX, los destructores que la "
-"Armada austrohúngara tenía en servicio se habían quedado obsoletos. "
-"Los líderes de la Armada encargaron seis destructores modernos que no fueran"
-" inferiores a sus homólogos extranjeros. Diversas compañías de construcción "
-"naval participaron en la competición de diseño de destructores, pero al "
-"final se inclinaron por la planta húngara Ganz-Danubius. En 1915, el barco "
-"resultante empezó operando en una escaramuza cerca de Vieste, donde "
-"el Tátra, apoyado por su buque hermano Lika, hundió el destructor italiano "
-"Turbine. Más tarde, el destructor participó en la primera batalla de "
-"Dirraquio y en un asalto a una presa de Otranto. Tras la I Guerra Mundial, "
-"el barco se transfirió a la Armada italiana, donde recibió el nombre de "
-"Fasana."
+"<p>A finales de la primera década del siglo XX, los torpederos de clase "
+"Huszár, que estaban en servicio en la armada austrohúngara, habían quedado "
+"notablemente obsoletos. En el marco del programa de refuerzo de la flota se "
+"encargaron seis destructores modernos, capaces de competir con los buques de"
+" esta clase de otros países.</p><p class=\"p_spacing\"> </p><p>El destructor"
+" Tátra fue construido en el astillero Ganz-Danubius. El 24 de mayo de 1915, "
+"durante un enfrentamiento en Vieste, junto con su gemelo Lika hundió el "
+"destructor italiano Turbine. El 28 de diciembre de 1915, el Tátra participó "
+"en la primera batalla de Durazzo, y en diciembre de 1917, en el combate del "
+"estrecho de Otranto. Tras la Primera Guerra Mundial, el buque fue entregado "
+"a la Armada italiana y rebautizado como Fasana.</p>"
 
 msgid "IDS_PWSD102_FULL"
 msgstr "Tátra"
@@ -149226,15 +150040,18 @@ msgstr "Romulus"
 
 msgid "IDS_PWSD103_DESCR"
 msgstr ""
-"Muchos de los integrantes de los Tratados Navales de Londres y Washington "
-"intentaron buscar vacíos legales en los textos de los tratados. Estos "
-"tratados, que determinaban el tamaño y el armamento de los tipos de barcos, "
-"permitían la construcción ilimitada de barcos con un desplazamiento inferior"
-" a 600 toneladas. En la década de 1930, Italia construyó 32 destructores de "
-"clase Spica, los cuales, en términos de armamento y velocidad, eran muy "
-"similares a destructores. En 1939, Suecia compró a Italia los dos primeros "
-"barcos de esta clase, el Spica y el Astore, los cuales se rebautizaron como "
-"Romulus y Remus."
+"<p>Las condiciones de los tratados navales de Washington y Londres limitaban"
+" la construcción de buques de guerra, pero permitían construir barcos con un"
+" desplazamiento inferior a 600 t sin limitaciones cuantitativas.</p><p "
+"class=\"p_spacing\"> </p><p>Entre 1932 y 1938, la Armada italiana se reforzó"
+" con 32 torpederos de clase Spica, que formalmente no entraban en las "
+"restricciones y que por velocidad y armamento se acercaban a los "
+"destructores de generaciones anteriores. En 1939, Suecia adquirió a Italia "
+"los dos primeros buques de la serie, el Spica y el Astore, que recibieron "
+"los nombres de Romulus y Remus.</p><p class=\"p_spacing\"> </p><p>En 1940, "
+"ambos buques fueron capturados por el Reino Unido: los británicos temían que"
+" pudieran caer en manos de Alemania. Tras negociaciones diplomáticas, los "
+"cuatro buques suecos fueron liberados.</p>"
 
 msgid "IDS_PWSD103_FULL"
 msgstr "Romulus"
@@ -149250,17 +150067,20 @@ msgstr "Klas Horn"
 
 msgid "IDS_PWSD104_DESCR"
 msgstr ""
-"Con la intención de fortalecer su flota, el gobierno sueco empezó a negociar"
-" con Estados Unidos la adquisición de varios destructores «flush-deck» (con "
-"una cubierta continua de proa a popa). La compra no llegó a llevarse a cabo,"
-" pero sus diseños formaron la base de los destructores de clase Ehrensköld "
-"que se pusieron en grada en 1924. Un desarrollo posterior en 1929 resultó en"
-" la puesta en grada de dos barcos con un diseño mejorado: el Klas Horn y "
-"el Klas Uggla. El buque líder de la serie Klas Horn se construyó en el "
-"astillero de Kockums, en Malmö. En septiembre de 1941, como resultado de una"
-" explosión en una base militar, ambos destructores recibieron mucho daño y "
-"se hundieron. El Klas Uggla no se restauró y se retiró, mientras que "
-"el Klas Horn se reflotó y reparó usando partes de su buque hermano."
+"<p>Tras la Primera Guerra Mundial, la Armada sueca necesitaba renovar su "
+"plantilla de buques. El Gobierno de Suecia inició negociaciones con Estados "
+"Unidos para adquirir varios destructores «de cubierta lisa». El acuerdo no "
+"se llevó a cabo; sin embargo, el diseño de estos buques sirvió de base para "
+"los destructores suecos de la clase Ehrensköld, puestos en grada en 1924. En"
+" 1929, en el marco del desarrollo posterior de la clase, se pusieron en "
+"grada dos buques más de diseño mejorado: Klas Horn y Klas Uggla.</p><p "
+"class=\"p_spacing\"> </p><p>El buque líder de la serie, el Klas Horn, se "
+"construyó en el astillero Kockums de Malmö. En septiembre de 1941, ambos "
+"destructores sufrieron graves daños y se hundieron a causa de una explosión "
+"en la base naval de Mersgrann, en Horsfjärden. El Klas Uggla no fue "
+"reparado, mientras que el Klas Horn fue reflotado y reparado utilizando, "
+"entre otras piezas, componentes de su gemelo. El destructor permaneció en "
+"servicio hasta 1958, tras lo cual se utilizó como buque escuela.</p>"
 
 msgid "IDS_PWSD104_FULL"
 msgstr "Klas Horn"
@@ -149276,14 +150096,14 @@ msgstr "Visby"
 
 msgid "IDS_PWSD105_DESCR"
 msgstr ""
-"En 1941, como parte de los esfuerzos por fortalecer la Armada, se ordenó la "
-"construcción de cuatro barcos de clase Visby (una versión mejorada de la "
-"clase Göteborg). El buque líder de la serie, el Visby, se construyó en el "
-"astillero de Götaverken, en Gotemburgo, se botó en octubre de 1942 y entró "
-"en servicio en agosto de 1943. Tras un largo y «silencioso» servicio, a "
-"principios de la década de 1960, los destructores de esta clase "
-"se convirtieron en fragatas antisubmarinas. Los barcos recibieron "
-"helipuertos y lanzabombas."
+"<p>Antes de la Segunda Guerra Mundial, la Armada sueca se reforzó con cuatro"
+" destructores de las clases Ehrensköld y Klas Horn, y después con seis "
+"buques de la clase Göteborg. Tras la explosión de Horsfjärden en 1941, a "
+"consecuencia de la cual tres destructores sufrieron graves daños, se decidió"
+" construir cuatro buques más.</p><p class=\"p_spacing\"> </p><p>La nueva "
+"serie, que entró en servicio en 1943-44, recibió el nombre de Visby. El "
+"buque líder de la serie se construyó en el astillero Götaverken de "
+"Gotemburgo y formó parte de la Armada sueca hasta 1982.</p>"
 
 msgid "IDS_PWSD105_FULL"
 msgstr "Visby"
@@ -149299,13 +150119,14 @@ msgstr "Västerås"
 
 msgid "IDS_PWSD106_DESCR"
 msgstr ""
-"En 1933 y 1934, la Armada polaca planeaba construir una serie de "
-"destructores nuevos y organizó una competición donde participaron "
-"constructores navales europeos. Kockums, un astillero sueco de Malmö, "
-"presentó un proyecto basado en los destructores de clase Göteborg que "
-"se acababan de poner en grada, pero cuyo desplazamiento era un 50 % mayor. "
-"Además, tenía mejor armamento. El proyecto que prevaleció vino de una firma "
-"británica y resultó en la aparición de los destructores de clase Grom."
+"<p>En 1933–34, las fuerzas navales de Polonia anunciaron un concurso entre "
+"constructores navales europeos para el desarrollo de nuevos destructores. "
+"También participó el astillero sueco Kockums de Malmö. Su proyecto se basaba"
+" en los destructores de clase Göteborg, que acababan de ser puestos en "
+"grada, pero se diferenciaba por tener un desplazamiento una vez y media "
+"mayor y un armamento reforzado.</p><p class=\"p_spacing\"> </p><p>La "
+"victoria fue para la empresa británica, que posteriormente desarrolló los "
+"destructores de clase Grom.</p>"
 
 msgid "IDS_PWSD106_FULL"
 msgstr "Västerås"
@@ -149321,15 +150142,15 @@ msgstr "Skåne"
 
 msgid "IDS_PWSD107_DESCR"
 msgstr ""
-"A la vez que se construían los destructores de clase Visby, los "
-"constructores navales suecos planearon fabricar barcos de mayor tamaño que "
-"fueran capaces de competir en igualdad de condiciones con destructores "
-"grandes extranjeros. La novedad técnica principal iba a ser la artillería de"
-" la batería principal: se planeó que fuera de doble propósito y que "
-"estuviera colocada en monturas de torretas. Una opción fue un proyecto con "
-"un desplazamiento estándar de 1800 toneladas. Hubo planes para construir "
-"cuatro destructores grandes. El proceso de diseño continuó y, más tarde, "
-"culminó en la aparición de los destructores de clase Öland."
+"<p>Al mismo tiempo que se construían los destructores de clase Visby, los "
+"constructores navales suecos desarrollaban un proyecto de barcos más grandes"
+" capaces de competir en igualdad de condiciones con los grandes destructores"
+" extranjeros. La principal novedad técnica debía ser la artillería del "
+"calibre principal: se planeaba hacerla universal e instalarla en "
+"torres.</p><p class=\"p_spacing\"> </p><p>Una de las variantes era un "
+"proyecto con un desplazamiento estándar de 1800 t. En total se planeaba "
+"construir cuatro grandes destructores. El diseño continuó y posteriormente "
+"dio lugar a los destructores de clase Öland.</p>"
 
 msgid "IDS_PWSD107_FULL"
 msgstr "Skåne"
@@ -149345,18 +150166,17 @@ msgstr "Öland"
 
 msgid "IDS_PWSD108_DESCR"
 msgstr ""
-"Cuando tuvieron que elegir el mejor diseño para un destructor nuevo, los "
-"expertos suecos estudiaron los barcos extranjeros y notaron una tendencia "
-"hacia un mayor desplazamiento y un armamento de calibre principal de doble "
-"propósito. En 1941 y 1942, se presentó una serie de proyectos de barcos con "
-"desplazamientos de entre 1750 y 2500 toneladas, velocidades de 35-38 nudos y"
-" baterías principales con un armamento de 2-3 monturas con cañones gemelos. "
-"El Öland y el Uppland se construyeron siguiendo un «proyecto compromiso» que"
-" incorporaba dos de las monturas de batería principal más recientes "
-"diseñadas para una máxima cadencia de tiro. El proyecto fue un éxito, aunque"
-" algo tardío. Durante sus años de servicio, el destructor pasó por cuatro "
-"procesos de actualización que incluyeron la instalación de radares y lo "
-"último en equipamiento antisubmarino."
+"<p>Al elegir el proyecto óptimo para un nuevo destructor, los especialistas "
+"suecos estudiaron buques extranjeros y observaron una tendencia al aumento "
+"del desplazamiento y a la universalización del armamento principal. En "
+"1941–42 se presentó una serie de proyectos de buques con un desplazamiento "
+"de entre 1750 y 2500 t y un armamento compuesto por dos o tres monturas "
+"dobles de calibre principal.</p><p class=\"p_spacing\"> </p><p>El buque "
+"líder de la serie, el destructor Öland, recibió como armamento las más "
+"modernas monturas de calibre principal, diseñadas para una cadencia de tiro "
+"máxima. Durante sus años de servicio, el destructor pasó por cuatro "
+"modernizaciones, que incluían la instalación de radares y equipo "
+"antisubmarino.</p>"
 
 msgid "IDS_PWSD108_FULL"
 msgstr "Öland"
@@ -149372,12 +150192,14 @@ msgstr "Östergötland"
 
 msgid "IDS_PWSD109_DESCR"
 msgstr ""
-"Construidos entre 1951 y 1956, los destructores de clase Halland demostraron"
-" ser demasiado grandes y caros. Por lo tanto, para completar las dos "
-"flotillas de destructores planeadas, se eligió un proyecto más barato basado"
-" en la clase Öland anterior. El buque líder, el Östergötland, se construyó "
-"en Gotemburgo. En 1961, junto con el destructor Öland, hizo una larga "
-"travesía por aguas europeas y paró en nueve puertos."
+"<p>Los destructores de clase Halland, construidos en 1951–56, resultaron "
+"demasiado grandes y caros, por lo que para la construcción de las dos "
+"flotillas de destructores previstas se eligió un proyecto más económico "
+"basado en la clase Öland. Cuatro buques se pusieron en gradas en 1955.</p><p"
+" class=\"p_spacing\"> </p><p>El buque líder de la serie, el Östergötland, se"
+" construyó en un astillero de Gotemburgo. En 1961, junto con el destructor "
+"Öland, realizó una larga travesía por aguas europeas, visitando nueve "
+"puertos.</p>"
 
 msgid "IDS_PWSD109_FULL"
 msgstr "Östergötland"
@@ -149393,14 +150215,15 @@ msgstr "Halland"
 
 msgid "IDS_PWSD110_DESCR"
 msgstr ""
-"La construcción del segundo par de barcos de clase Öland se canceló, y en "
-"1951 los destructores Halland y Småland se pusieron en grada basados en un "
-"proyecto mejorado. El desplazamiento de los barcos aumentó un 50 %, y "
-"recibieron armamento antiaéreo y radiotécnico más avanzado, así como cañones"
-" de la batería principal nuevos. El buque líder, el Halland, se botó en 1952"
-" y entró en servicio en 1955. Como se dieron de baja los cruceros de clase "
-"Tre Kronor, los destructores de clase Halland se convirtieron en los barcos "
-"más grandes de la Armada sueca."
+"<p>Los destructores Halland y Småland fueron puestos en grada en 1951, tras "
+"la cancelación de la construcción de la segunda pareja de buques de la clase"
+" Öland. Los nuevos buques se distinguían por un desplazamiento 1,5 veces "
+"mayor, un armamento antiaéreo y radioelectrónico más desarrollado, así como "
+"por nuevos cañones de la batería principal.</p><p class=\"p_spacing\"> "
+"</p><p>Halland, el buque líder de la serie, fue construido en un astillero "
+"de Gotemburgo. Cuando los cruceros de la clase Tre Kronor fueron dados de "
+"baja, los destructores de la clase Halland se convirtieron en los mayores "
+"buques de la flota sueca.</p>"
 
 msgid "IDS_PWSD110_FULL"
 msgstr "Halland"
@@ -149416,15 +150239,16 @@ msgstr "Dalarna"
 
 msgid "IDS_PWSD111_DESCR"
 msgstr ""
-"Según los planes para el desarrollo de la Armada sueca, la unidad táctica "
-"principal iba a estar formada por un escuadrón de varios destructores con un"
-" líder. Los cruceros de clase Tre Kronor hicieron de líderes, pero en la "
-"segunda mitad de la década de 1940, se consideró una alternativa para "
-"construir un líder de escuadrón especial. En 1947, se presentaron tres "
-"borradores de diseño para su consideración que tenían un desplazamiento "
-"estándar de 2400, 3000 y 4660 t. El líder de 3000 toneladas admitía la "
-"instalación de tres monturas de cañones gemelos de 120 mm y dos tubos "
-"lanzatorpedos."
+"<p>Según los planes de desarrollo de la flota sueca, la principal unidad "
+"táctica debía ser una escuadra de destructores encabezada por un líder. "
+"Inicialmente, este papel se asignaba a los cruceros de la clase Tre Kronor; "
+"sin embargo, en la segunda mitad de la década de 1940 se consideró la "
+"posibilidad de construir un buque especial para este propósito.</p><p "
+"class=\"p_spacing\"> </p><p>El 21 de marzo de 1947 se presentaron a examen "
+"tres proyectos de líder de escuadra con un desplazamiento estándar de 2400, "
+"3000 y 4660 t. El proyecto con un desplazamiento de 3000 t debía recibir un "
+"armamento compuesto por tres montajes artilleros gemelos de 120 mm y dos "
+"tubos lanzatorpedos.</p>"
 
 msgid "IDS_PWSD111_FULL"
 msgstr "Dalarna"
@@ -149440,18 +150264,19 @@ msgstr "Muavenet"
 
 msgid "IDS_PWSD205_DESCR"
 msgstr ""
-"En 1938, Turquía encargó cuatro barcos de la clase I más reciente a Gran "
-"Bretaña. Sin embargo, Gran Bretaña compró dos de ellos, incluido el "
-"Muavenet, cuando estalló la II Guerra Mundial. El Muavenet, que se convirtió"
-" en el HMS Inconstant, empezó su servicio en la Flota de Aguas Nacionales y "
-"luego se transfirió a la Flota Oriental, donde participó en operaciones "
-"anfibias alrededor de Madagascar. En el verano de 1942, el barco formó parte"
-" de convoyes hacia Malta. Más tarde, luchó en el Atlántico, donde escoltó a "
-"los convoyes que se dirigían al norte y proporcionó cobertura para los "
-"desembarcos de Normandía. En 1946, el barco se devolvió a Turquía, donde de "
-"nuevo volvió a llamarse Muavenet en honor al destructor Muâvenet-i Millîye, "
-"el cual hundió el acorazado británico Goliath durante la campaña de "
-"Galípoli."
+"<p>Tras la Primera Guerra Mundial, la flota turca estaba compuesta "
+"principalmente por buques obsoletos y escasos. Con el objetivo de modernizar"
+" la flota, Turquía encargó en 1938 a Gran Bretaña cuatro buques del novísimo"
+" tipo I. Pero con el inicio de la Segunda Guerra Mundial, dos de ellos, el "
+"Muavenet y el Gayret, fueron comprados por la Flota Metropolitana.</p><p "
+"class=\"p_spacing\"> </p><p>El Muavenet, que pasó a ser el HMS Inconstant, "
+"participó en operaciones de desembarco en Madagascar, en la escolta de "
+"convoyes a Malta, combatió en el Atlántico escoltando convoyes árticos y "
+"proporcionando cobertura al desembarco de Normandía.</p><p "
+"class=\"p_spacing\"> </p><p>En 1946, el buque fue devuelto a Turquía, donde "
+"recuperó el nombre de Muavenet, en honor al destructor Muavenet-i Milliye, "
+"que hundió el acorazado británico Goliath durante la operación de los "
+"Dardanelos.</p>"
 
 msgid "IDS_PWSD205_FULL"
 msgstr "Muavenet"
@@ -149467,16 +150292,22 @@ msgstr "Stord"
 
 msgid "IDS_PWSD206_DESCR"
 msgstr ""
-"Con el estallido de la II Guerra Mundial, Gran Bretaña empezó a construir "
-"destructores en masa, en series de ocho unidades. Dos de estos barcos se "
-"transfirieron a la Armada noruega y recibieron los nombres de Stord y "
-"Svenner. Entre 1943 y 1944, el Stord participó en operaciones en el "
-"Atlántico Norte y escoltó convoyes polares. Durante la batalla del Cabo "
-"Norte, el destructor tuvo su papel en el hundimiento del acorazado alemán "
-"Scharnhorst. En 1944, el barco proporcionó cobertura para los desembarcos de"
-" Normandía y después volvió a escoltar convoyes que se dirigían hacia la "
-"URSS. Después de la guerra, el Stord se convirtió en el buque insignia de la"
-" Armada noruega."
+"<p>Con el inicio de la Segunda Guerra Mundial, Gran Bretaña puso en marcha "
+"la construcción masiva de destructores en series de ocho buques. Se tomaron "
+"como base los proyectos de preguerra, simplificando la construcción para "
+"acelerar la producción. Los destructores iban armados con cuatro cañones de "
+"calibre 102-120 mm y uno o dos tubos lanzatorpedos cuádruples.</p><p "
+"class=\"p_spacing\"> </p><p>Dos destructores, el HMS Success y el HMS Shark,"
+" fueron entregados a Noruega aún en la fase de construcción. Recibieron los "
+"nombres de Stord y Svenner.</p><p class=\"p_spacing\"> </p><p>En 1943-1944, "
+"el Stord participó en operaciones en el Atlántico Norte y escoltó convoyes "
+"polares. El 26 de diciembre de 1943, en la batalla del cabo Norte, participó"
+" en el hundimiento del acorazado alemán Scharnhorst, lanzándole cuatro "
+"torpedos y logrando un impacto.</p><p class=\"p_spacing\"> </p><p>En el "
+"verano de 1944, el destructor cubrió el desembarco aliado en Normandía, tras"
+" lo cual regresó a la escolta de convoyes hacia la URSS. Tras la guerra, el "
+"Stord pasó a ser propiedad de Noruega y sirvió como buque insignia de la "
+"flota, y después como buque escuela.</p>"
 
 msgid "IDS_PWSD206_FULL"
 msgstr "Stord"
@@ -149492,15 +150323,20 @@ msgstr "Grom"
 
 msgid "IDS_PWSD207_DESCR"
 msgstr ""
-"El Grom y el Błyskawica entraron en servicio en 1937 y se convirtieron en "
-"los destructores europeos más poderosos de su época, justo por detrás de los"
-" franceses más modernos. Con el inicio de la II Guerra Mundial, los "
-"destructores cruzaron el Báltico hacia Gran Bretaña para ayudar a escoltar "
-"convoyes con suministros de guerra hacia Polonia. Debido a la caída de "
-"Polonia, los convoyes nunca se organizaron, y el Grom acabó bajo el mando de"
-" la Armada británica, mientras fue parte de ella, participó en la campaña de"
-" Noruega. El 4 de mayo de 1940, una bomba impactó en uno de los tubos "
-"lanzatorpedos del Grom, lo que detonó los torpedos y el Grom se hundió."
+"<p>La construcción de nuevos buques de guerra en Alemania y la URSS impulsó "
+"al mando polaco a iniciar la modernización de la flota. En 1936 se aprobó un"
+" programa de seis años que preveía la construcción de cuatro grandes "
+"destructores.</p><p class=\"p_spacing\"> </p><p>En 1935, en un astillero "
+"británico se pusieron en grada el Grom y el Błyskawica, que se convirtieron "
+"en dos de los destructores europeos más potentes de su época.</p><p "
+"class=\"p_spacing\"> </p><p>Al estallar la Segunda Guerra Mundial, ambos "
+"buques se abrieron paso a través del Báltico hasta el Reino Unido en el "
+"marco de la operación «Pekín». El Grom pasó a estar bajo el mando de la "
+"flota británica y participó en la campaña de Noruega.</p><p "
+"class=\"p_spacing\"> </p><p>El 4 de mayo de 1940, una bomba lanzada por un "
+"bombardero alemán Heinkel He 111 alcanzó el aparato lanzatorpedos del "
+"destructor. La explosión de los torpedos provocó el rápido hundimiento del "
+"buque. Murieron 59 miembros de la tripulación.</p>"
 
 msgid "IDS_PWSD207_FULL"
 msgstr "Grom"
@@ -149516,20 +150352,21 @@ msgstr "Split"
 
 msgid "IDS_PWSD208_DESCR"
 msgstr ""
-"En la década de 1930, por encargo de la Armada yugoslava, los especialistas "
-"franceses diseñaron un destructor grande basado en Le Fantasque. La "
-"instalación de caldera y turbina se compró al Reino Unido, mientras que el "
-"sistema de control de disparo de los cañones se compró a Francia. El Split, "
-"un barco que recibió el nombre de la ciudad donde se construyó, se puso en "
-"grada en 1939 y se iba a armar con cinco cañones de 140 mm de fabricación "
-"checoslovaca. En 1941, los italianos capturaron la ciudad de Split y "
-"decidieron completar la construcción del barco. En 1943, el destructor se "
-"botó y se rebautizó como Spalato. Tras la capitulación de Italia, el barco "
-"fue encallado en el puerto. En 1948, Yugoslavia volvió a trabajar en él, "
-"pero ya no fue posible recibir armas de Checoslovaquia, así que el Split "
-"finalmente se completó con armamento británico-estadounidense. El barco "
-"entró en servicio en 1959 e inmediatamente se convirtió en el buque insignia"
-" de la Armada."
+"<p>En la década de 1930, por encargo de la Armada yugoslava, especialistas "
+"franceses diseñaron el proyecto de un destructor de gran tamaño basado en el"
+" tipo francés Le Fantasque. La planta de calderas y turbinas se compró en el"
+" Reino Unido, y el sistema de control de tiro, en Francia.</p><p "
+"class=\"p_spacing\"> </p><p>El Split se puso en grada en 1939. Según el "
+"proyecto original, se planeaba armarlo con cinco cañones de 140 mm de "
+"fabricación checoslovaca. En 1941, las tropas italianas capturaron el "
+"destructor y decidieron continuar su construcción. En 1943, el buque fue "
+"rebautizado como Spalato y botado, pero no se llegó a completar: tras la "
+"capitulación de Italia, el destructor fue varado en el propio puerto.</p><p "
+"class=\"p_spacing\"> </p><p>En 1948, Yugoslavia reanudó la construcción ya "
+"según un proyecto modificado: el buque fue equipado con armamento de "
+"fabricación británica y estadounidense. En 1959, el Split, que recuperó su "
+"nombre anterior, se incorporó a la flota y se convirtió de inmediato en su "
+"buque insignia.</p>"
 
 msgid "IDS_PWSD208_FULL"
 msgstr "Split"
@@ -149545,18 +150382,19 @@ msgstr "L. Katsonis"
 
 msgid "IDS_PWSD209_DESCR"
 msgstr ""
-"A finales de la década de 1920, hubo un desacuerdo entre los líderes de la "
-"Armada griega: unos querían invertir en la construcción de un mayor número "
-"de barcos convencionales, y otros preferían construir una menor cantidad de "
-"barcos, pero que fueran más potentes. En 1929, mientras Turquía compraba "
-"cuatro destructores a Italia, la primera opción prevaleció y, finalmente, "
-"Grecia encargó que se construyeran cuatro destructores con tecnología "
-"simplificada, también en Italia. La otra opción habría sido encargar un par "
-"de barcos grandes con cañones de 140 mm. El barco más adecuado fue uno de "
-"los diseños preliminares para un crucero de flota que el almirantazgo "
-"británico estaba considerando en aquel momento: un crucero de clase E armado"
-" con seis cañones de 140 mm. El Lambros Katsonis recibió ese nombre en honor"
-" al líder de la liberación nacional del pueblo griego."
+"<p>A finales de la década de 1920, la flota griega necesitaba una "
+"renovación: los buques obsoletos construidos entre finales del siglo XIX y "
+"principios del XX se retiraban paulatinamente del servicio. El mando se "
+"enfrentó a una elección: construir más destructores convencionales o apostar"
+" por un número menor de buques más potentes. Finalmente se impuso el primer "
+"enfoque, y en 1929 Grecia encargó a Italia la construcción de cuatro "
+"destructores simplificados y abaratados.</p><p class=\"p_spacing\"> "
+"</p><p>La alternativa podrían haber sido varios buques algo más grandes con "
+"armamento de 140 mm. Como base se podría haber tomado uno de los "
+"anteproyectos de crucero de la flota que se estudiaron en la Armería "
+"británica: la «variante E», equipada con seis cañones de 140 mm.</p><p "
+"class=\"p_spacing\"> </p><p>Lambros Katsonis lleva el nombre de una figura "
+"de la lucha por la liberación nacional del pueblo griego.</p>"
 
 msgid "IDS_PWSD209_FULL"
 msgstr "Lambros Katsonis"
@@ -149572,15 +150410,17 @@ msgstr "Gdańsk"
 
 msgid "IDS_PWSD210_DESCR"
 msgstr ""
-"Polonia pretendía alcanzar la superioridad naval basándose en la calidad más"
-" que en la cantidad. Con esta finalidad, diseñaron grandes destructores "
-"capaces de enfrentarse a cruceros ligeros. A finales de la década de 1930, "
-"se consideraron varios proyectos de este tipo. Los destructores de clase "
-"Mogador eran adecuados para lo que se quería, pues eran comparables a los "
-"cruceros ligeros en ciertos parámetros y los superaban en otros. Si se "
-"hubieran construido barcos de esta clase en Francia, después de la guerra "
-"habrían recibido sistemas de defensa aérea, radares y torpedos, todos de "
-"fabricación soviética."
+"<p>En la década de 1930, el mando polaco planeaba la construcción de grandes"
+" destructores que debían superar a los barcos enemigos similares gracias a "
+"la calidad de su armamento y sus capacidades de combate. Estos barcos "
+"recibieron el nombre de «buques cruzados» y debían rivalizar incluso con los"
+" cruceros ligeros.</p><p class=\"p_spacing\"> </p><p>A esta descripción se "
+"ajustaban los destructores franceses de clase Mogador, que en varios "
+"aspectos eran comparables a los cruceros ligeros y, en algunos, como la "
+"velocidad, los superaban. Si Polonia hubiera encargado barcos de este tipo "
+"en Francia, los destructores que sobrevivieron a la guerra podrían haber "
+"recibido en las décadas de 1950 y 1960 sistemas soviéticos de defensa "
+"antiaérea, equipos de radar y torpedos.</p>"
 
 msgid "IDS_PWSD210_FULL"
 msgstr "Gdańsk"
@@ -149596,17 +150436,18 @@ msgstr "Błyskawica"
 
 msgid "IDS_PWSD501_DESCR"
 msgstr ""
-"Siguiendo los planes de la Operación Pekín, el ORP Błyskawica y su buque "
-"hermano, el ORP Grom, zarparon hasta Gran Bretaña en septiembre de 1939, "
-"donde los mejoraron para llevar a cabo operaciones en el Atlántico Norte. "
-"En 1940, el barco participó en la campaña noruega y en la evacuación de "
-"Dunkerque. El destructor llevó a cabo misiones de escolta y patrulla en el "
-"Atlántico y escoltó transportes militares. En 1944, el Błyskawica luchó "
-"contra destructores alemanes en la batalla cerca de la isla de Ouessant y "
-"cubrió a las tropas que desembarcaban en Normandía. Tras ser entregado al "
-"nuevo gobierno polaco, el destructor se modernizó y los cañones antiaéreos y"
-" los de su batería principal se reemplazaron por armas de estilo soviético. "
-"En mayo de 1976, el Błyskawica se convirtió en un barco museo en Gdynia."
+"<p>El destructor polaco Błyskawica, segundo buque de la clase Grom, fue "
+"puesto en grada en septiembre de 1935.</p><p class=\"p_spacing\"> </p><p>En "
+"1939, junto con su buque gemelo, logró llegar a Gran Bretaña, donde fue "
+"modernizado para operar en el Atlántico Norte. En 1940, el Błyskawica "
+"participó en la campaña de Noruega y en la evacuación de las fuerzas "
+"británicas de Dunkerque. Posteriormente tomó parte en operaciones de convoy "
+"y patrullaje en el Atlántico, escoltó transportes de tropas y, en 1944, "
+"combatió contra destructores alemanes en la batalla de la isla de Ushant, "
+"mientras cubría a las tropas durante el desembarco en Normandía.</p><p "
+"class=\"p_spacing\"> </p><p>En 1947, el buque fue entregado al nuevo "
+"gobierno polaco. En mayo de 1976, el Błyskawica se convirtió en buque museo "
+"en la ciudad de Gdynia.</p>"
 
 msgid "IDS_PWSD501_FULL"
 msgstr "Błyskawica"
@@ -149622,14 +150463,18 @@ msgstr "Piorun"
 
 msgid "IDS_PWSD507_DESCR"
 msgstr ""
-"El HMS Nerissa, un destructor británico de clase N, fue construido en el "
-"astillero de Clydebank y transferido a la Armada polaca, donde recibió el "
-"nombre de ORP Piorun. Como parte de la 4.a Flotilla de Destructores, en mayo"
-" de 1941, el barco participó en la caza del Bismarck. Posteriormente, el "
-"Piorun fue transferido al mar Mediterráneo, donde participó en la escolta de"
-" los convoyes de Malta y en la cobertura del desembarco aliado en Sicilia. "
-"En 1944, el barco regresó al Atlántico, donde participó en el combate contra"
-" destructores alemanes en la batalla de Ouessant."
+"<p>El HMS Nerissa, un destructor de clase N, se construyó en el astillero "
+"John Brown en Escocia. Un mes antes de entrar en servicio, el barco fue "
+"transferido a la Armada polaca y rebautizado como ORP Piorun.</p><p "
+"class=\"p_spacing\"> </p><p>Como parte de la 4.a Flotilla de Destructores, "
+"en mayo de 1941 el Piorun participó en la caza del Bismarck. Posteriormente,"
+" el barco fue trasladado al mar Mediterráneo, donde escoltó convoyes de "
+"Malta, y en el verano de 1943 cubrió el desembarco aliado en Sicilia. En "
+"junio de 1944, tras regresar al Atlántico, el Piorun participó en el combate"
+" contra destructores alemanes cerca de la isla de Ushant.</p><p "
+"class=\"p_spacing\"> </p><p>En 1946, el destructor fue devuelto al Reino "
+"Unido y rebautizado como HMS Noble. Sirvió en la Armada británica hasta "
+"1955.</p>"
 
 msgid "IDS_PWSD507_FULL"
 msgstr "Piorun"
@@ -149645,14 +150490,15 @@ msgstr "Orkan"
 
 msgid "IDS_PWSD508_DESCR"
 msgstr ""
-"El destructor de clase M HMS Myrmidon se puso en grada en el astillero de "
-"Fairfield, en Escocia, en diciembre de 1939, se botó en marzo de 1942 y se "
-"puso en servicio el 18 de noviembre de 1942. El día de su puesta en "
-"servicio, el barco se entregó solemnemente a una tripulación polaca y el "
-"destructor recibió el nombre de ORP Orkan. El buque sirvió en el Ártico y "
-"escoltó a los convoyes del norte. Mientras escoltaba al convoy SC-143, el "
-"barco recibió el impacto de un torpedo que había disparado un submarino "
-"alemán U-378 y se hundió."
+"<p>El HMS Myrmidon, un destructor de la clase M, fue puesto en grada en el "
+"astillero escocés Fairfield en diciembre de 1939. Al entrar en servicio, el "
+"buque fue entregado a una tripulación polaca y rebautizado como ORP "
+"Orkan.</p><p class=\"p_spacing\"> </p><p>Durante la Segunda Guerra Mundial, "
+"el destructor escoltó convoyes árticos. En julio de 1943, transportó desde "
+"Gibraltar a Inglaterra el cuerpo del comandante en jefe polaco Władysław "
+"Sikorski.</p><p class=\"p_spacing\"> </p><p>El 8 de octubre de 1943, "
+"mientras escoltaba el convoy SC-143, el Orkan recibió el impacto de un "
+"torpedo del submarino alemán U-378 y se hundió en pocos minutos.</p>"
 
 msgid "IDS_PWSD508_FULL"
 msgstr "Orkan"
@@ -149668,17 +150514,22 @@ msgstr "Velos"
 
 msgid "IDS_PWSD509_DESCR"
 msgstr ""
-"El USS Charrette, un destructor de clase Fletcher, se construyó en Boston. "
-"El barco luchó en el Pacífico escoltando portaaviones, llevó a cabo "
-"operaciones de asalto y participó en la batalla del golfo de Leyte. En 1947,"
-" se envió a la reserva, donde se quedó hasta 1959, cuando los Estados Unidos"
-" entregaron el barco a Grecia, donde recibió el nombre de Velos. En 1973, el"
-" comandante del barco, Nikolaos Pappas, protestó en contra de la «dictadura "
-"de los coroneles» llevándose el destructor a Italia, donde pidió asilo "
-"político para él y su tripulación. Al año siguiente, tras la caída de la "
-"dictadura, los marineros volvieron a Grecia. En 1994, el destructor "
-"fue declarado museo antidictatorial en reconocimiento a la devoción de la "
-"Armada por la constitución y la democracia."
+"<p>El USS Charrette, un destructor de la clase Fletcher, fue construido en "
+"Boston. En mayo de 1943, entró en la Armada de los Estados Unidos: se "
+"utilizó para escoltar portaaviones y en operaciones de incursión, y "
+"participó en la batalla del golfo de Leyte. En 1947, el buque fue retirado a"
+" la reserva y puesto en conservación.</p><p class=\"p_spacing\"> </p><p>En "
+"1959, en el marco del programa de ayuda militar, Estados Unidos cedió el "
+"destructor a Grecia, donde recibió el nombre de Velos. Como parte de la "
+"flota griega, el buque participó en maniobras y fue desplegado durante las "
+"crisis greco-turcas de 1964-1987. En 1973, el comandante del destructor, "
+"Nikolaos Pappas, junto con parte de la tripulación, llevó el buque a Italia "
+"en señal de protesta contra la junta militar de los «coroneles negros». Allí"
+" los marineros solicitaron asilo político. Al año siguiente, tras la caída "
+"de la dictadura, regresaron a Grecia.</p><p class=\"p_spacing\"> </p><p>En "
+"1994, el Velos recibió la condición de museo de la lucha contra la dictadura"
+" política, en señal de la lealtad de la flota griega a la constitución y la "
+"democracia. Hoy el buque museo se encuentra en la ciudad de Salónica.</p>"
 
 msgid "IDS_PWSD509_FULL"
 msgstr "Velos"
@@ -149694,16 +150545,15 @@ msgstr "Friesland"
 
 msgid "IDS_PWSD510_DESCR"
 msgstr ""
-"A pesar de las importantes pérdidas que la Armada de los Países Bajos sufrió"
-" durante la II Guerra Mundial y las revueltas coloniales en las Indias "
-"Orientales, el proceso de diseño de nuevos barcos comenzó justo después de "
-"la guerra. La experiencia bélica mostró a los expertos neerlandeses que los "
-"submarinos se convertirían en una de las principales fuerzas de ataque en "
-"futuros conflictos. Por ello, el proyecto Onderzeebootjager 1949, que "
-"posteriormente se transformó en la clase Friesland, incorporó armamento "
-"antisubmarino y defensas AA mejoradas, así como un potente sistema de "
-"propulsión. Durante el período de 1951 a 1958, se construyeron ocho barcos "
-"de esta clase, y el Friesland fue el buque líder."
+"<p>Tras la Segunda Guerra Mundial, la flota de los Países Bajos necesitaba "
+"reconstruirse. Las dificultades financieras y las revueltas en las Indias "
+"Orientales Neerlandesas no permitieron emprender una construcción naval a "
+"gran escala; sin embargo, ya a finales de la década de 1940 comenzó el "
+"desarrollo de nuevos destructores. Durante su diseño se prestó especial "
+"atención a la defensa antisubmarina.</p><p class=\"p_spacing\"> </p><p>En "
+"1951–58 se construyeron 8 destructores de este tipo. El buque cabeza de "
+"serie recibió el nombre de Friesland. Se puso en quilla en diciembre de 1951"
+" y recibió una potente planta motriz y un armamento antiaéreo reforzado.</p>"
 
 msgid "IDS_PWSD510_FULL"
 msgstr "Friesland"
@@ -149719,17 +150569,18 @@ msgstr "Błyskawica B"
 
 msgid "IDS_PWSD517_DESCR"
 msgstr ""
-"Siguiendo los planes de la Operación Pekín, el ORP Błyskawica y su buque "
-"hermano, el ORP Grom, zarparon hasta Gran Bretaña en septiembre de 1939, "
-"donde los mejoraron para llevar a cabo operaciones en el Atlántico Norte. En"
-" 1940, el barco participó en la campaña noruega y en la evacuación de "
-"Dunkerque. El destructor llevó a cabo misiones de escolta y patrulla en el "
-"Atlántico y escoltó transportes militares. En 1944, el Błyskawica luchó "
-"contra destructores alemanes en la batalla cerca de la isla de Ouessant y "
-"cubrió a las tropas que desembarcaban en Normandía. Tras ser entregado al "
-"nuevo gobierno polaco, el destructor se modernizó y los cañones antiaéreos y"
-" los de su batería principal se reemplazaron por armas de estilo soviético. "
-"En mayo de 1976, el Błyskawica se convirtió en un barco museo en Gdynia."
+"<p>El destructor polaco Błyskawica, el segundo barco de la clase Grom, se "
+"puso en grada en septiembre de 1935.</p><p class=\"p_spacing\"> </p><p>En "
+"1939, junto con su gemelo, el barco logró llegar a Gran Bretaña, donde fue "
+"modernizado para operar en el Atlántico norte. En 1940, el Błyskawica "
+"participó en la campaña de Noruega y en la evacuación de las fuerzas "
+"británicas de Dunkerque. Más tarde tomó parte en operaciones de convoy y "
+"patrullaje en el Atlántico, escoltó transportes de tropas y, en 1944, "
+"combatió contra destructores alemanes en la batalla de la isla de Ushant, "
+"cubriendo a las tropas durante el desembarco en Normandía.</p><p "
+"class=\"p_spacing\"> </p><p>En 1947, el barco fue entregado al nuevo "
+"gobierno polaco. En mayo de 1976, el Błyskawica se convirtió en buque museo "
+"en la ciudad de Gdynia.</p>"
 
 msgid "IDS_PWSD517_FULL"
 msgstr "Błyskawica B"
@@ -149745,13 +150596,16 @@ msgstr "Błyskawica '63"
 
 msgid "IDS_PWSD518_DESCR"
 msgstr ""
-"Construido en Gran Bretaña por encargo de Polonia, este destructor se "
-"convirtió en uno de los barcos más célebres de la Segunda Guerra Mundial y, "
-"en la primavera de 1947, fue entregado al nuevo gobierno polaco. En 1951-52,"
-" el barco se modernizó: los cañones antiaéreos y los de su batería principal"
-" se reemplazaron por armas de estilo soviético. El destructor Błyskawica "
-"pasó la década de 1960 realizando visitas al extranjero y participando en "
-"ejercicios."
+"<p>Construido en Gran Bretaña por encargo de Polonia, el destructor "
+"Błyskawica se convirtió en uno de los barcos más famosos de la Segunda "
+"Guerra Mundial. En la primavera de 1947, la Flota Metropolitana entregó el "
+"barco al nuevo gobierno polaco. Entre 1951 y 1952, el Błyskawica pasó por "
+"una modernización en la que los cañones de la batería principal y de defensa"
+" antiaérea fueron sustituidos por armamento de modelo soviético.</p><p "
+"class=\"p_spacing\"> </p><p>En la década de 1960, el destructor participó en"
+" visitas al extranjero y ejercicios; en 1969 fue reclasificado como buque de"
+" defensa antiaérea. En mayo de 1976, el Błyskawica se convirtió en buque "
+"museo en la ciudad de Gdynia.</p>"
 
 msgid "IDS_PWSD518_FULL"
 msgstr "Błyskawica '63"
@@ -149767,15 +150621,14 @@ msgstr "Jäger"
 
 msgid "IDS_PWSD519_DESCR"
 msgstr ""
-"En 1917, Austria-Hungría comenzó a trabajar en un proyecto para construir un"
-" destructor de escuadra. Se planificó la construcción de un total de ocho "
-"destructores de escuadra y 12 destructores ordinarios. Blohm & Voss y Ganz-"
-"Danubius presentaron los diseños preliminares. El Comité Técnico Marino "
-"austrohúngaro desarrolló varios proyectos. Uno de los proyectos presentados "
-"en 1917 contemplaba la construcción de una lancha torpedera de "
-"2000 toneladas. El barco debía equiparse con cañones de batería principal de"
-" 6 pulgadas. Sin embargo, con el fin de la I Guerra Mundial y la caída de "
-"Austria-Hungría, estos destructores nunca se construyeron."
+"<p>En 1917, en Austria-Hungría se comenzó a elaborar el proyecto de un líder"
+" de destructores. En total, se planeaba construir ocho líderes y doce "
+"destructores de nuevo tipo.</p><p class=\"p_spacing\"> </p><p>En el concurso"
+" participaron la compañía alemana Blohm & Voss y la húngara Ganz-Danubius. "
+"Varios proyectos también fueron desarrollados por el Comité Técnico Naval, "
+"entre ellos el Torpedofahrzeug de 2000 t —«barco torpedero»—, presentado en "
+"octubre de 1917. El nuevo barco se planeaba dotarlo con cañones de 152 mm de"
+" calibre principal.</p>"
 
 msgid "IDS_PWSD519_FULL"
 msgstr "Jäger"
@@ -149791,15 +150644,14 @@ msgstr "Jäger B"
 
 msgid "IDS_PWSD599_DESCR"
 msgstr ""
-"En 1917, Austria-Hungría comenzó a trabajar en un proyecto para construir un"
-" destructor de escuadra. Se planificó la construcción de un total de ocho "
-"destructores de escuadra y 12 destructores ordinarios. Blohm & Voss y Ganz-"
-"Danubius presentaron los diseños preliminares. El Comité Técnico Marino "
-"austrohúngaro desarrolló varios proyectos. Uno de ellos era un proyecto de "
-"lancha torpedera de 2000 toneladas, presentado en octubre de 1917. El barco "
-"debía estar armado con cañones de batería principal de seis pulgadas. Debido"
-" al fin de la Primera Guerra Mundial y la disolución de Austria-Hungría, "
-"estos destructores nunca se construyeron."
+"<p>En 1917, en Austria-Hungría se comenzó a elaborar el proyecto de un líder"
+" de flotilla de destructores. En total, se planeaba construir ocho líderes y"
+" doce destructores del nuevo tipo.</p><p class=\"p_spacing\"> </p><p>En el "
+"concurso participaron la empresa alemana Blohm & Voss y la húngara Ganz-"
+"Danubius. El Comité Técnico Naval también desarrolló varios proyectos, entre"
+" ellos el Torpedofahrzeug de 2000 toneladas, un «buque torpetero» presentado"
+" en octubre de 1917. El nuevo barco se planeaba dotar de cañones de 152 mm "
+"de la batería principal.</p>"
 
 msgid "IDS_PWSD599_FULL"
 msgstr "Jäger B"
@@ -149815,14 +150667,16 @@ msgstr "Småland"
 
 msgid "IDS_PWSD610_DESCR"
 msgstr ""
-"El Småland, el segundo destructor de clase Halland, se puso en grada en el "
-"astillero de Eriksberg de Gotemburgo en el año 1951, se botó en octubre de "
-"1952 y entró en servicio en enero de 1956. El comandante de la Armada sueca,"
-" el almirante H. Strömbek, se convirtió en el «padrino» del destructor. El "
-"Småland sirvió en la misma flotilla de destructores que su buque hermano, el"
-" Halland. Se retiró en 1979 y se eliminó del registro en julio de 1984. En "
-"1987, el barco se transfirió al centro marítimo de Gotemburgo como barco "
-"museo, donde sigue a día de hoy."
+"<p>El Småland, segundo destructor de la clase Halland, se puso en grada en "
+"el astillero Eriksberg de Gotemburgo en 1951. Los nuevos destructores se "
+"distinguían por un desplazamiento una vez y media mayor, un armamento "
+"antiaéreo y radioelectrónico reforzado, así como por nuevos cañones de "
+"calibre principal. El «padrino» del buque fue el comandante de la Armada "
+"sueca, el almirante Helge Strömbäck.</p><p class=\"p_spacing\"> </p><p>El "
+"Småland sirvió en la misma flotilla que su gemelo Halland. En 1979, el "
+"destructor fue retirado del servicio y, en julio de 1984, fue dado de baja "
+"de la Armada. En 1987, el buque se entregó al Centro Marítimo de Gotemburgo,"
+" donde se convirtió en buque museo.</p>"
 
 msgid "IDS_PWSD610_FULL"
 msgstr "Småland"
@@ -149857,14 +150711,15 @@ msgstr "Ragnar"
 
 msgid "IDS_PWSD710_DESCR"
 msgstr ""
-"La unidad táctica principal de la flota sueca iba a estar formada por un "
-"escuadrón de varios destructores. Los cruceros de clase Tre Kronor hicieron "
-"de líderes, pero en la década de 1940, se consideró la construcción de un "
-"líder de escuadrón especial. El 21 de marzo de 1947, se presentaron tres "
-"diseños que tenían un desplazamiento estándar de 2400, 3000 y "
-"4660 toneladas. El mayor de los tres barcos tenía un blindaje ligero y "
-"estaba armado con dos monturas de cañones gemelos de 152 mm de doble "
-"propósito."
+"<p>Los planes de desarrollo de la construcción naval sueca preveían que la "
+"principal unidad táctica de la flota debía ser una escuadra de varios "
+"destructores encabezada por un líder. Durante un tiempo, los cruceros de la "
+"clase Tre Kronor desempeñaron ese papel; sin embargo, a finales de la década"
+" de 1940 se consideró la posibilidad de construir un buque especial para ese"
+" fin.</p><p class=\"p_spacing\"> </p><p>El 21 de marzo de 1947 se "
+"presentaron tres anteproyectos con un desplazamiento estándar de 2400, 3000 "
+"y 4660 toneladas. El mayor de los tres proyectos tenía un blindaje ligero y "
+"estaba armado con dos montajes dobles de cañones universales de 152 mm.</p>"
 
 msgid "IDS_PWSD710_FULL"
 msgstr "Ragnar"
@@ -155873,6 +156728,9 @@ msgstr "Palaciego"
 msgid "IDS_PZES310_HUANGDI_GOLD"
 msgstr "Dorado Lunar"
 
+msgid "IDS_PZES311_QINGDI_GOLD"
+msgstr "Emperador Verde"
+
 msgid "IDS_PZES400_WAAAGH"
 msgstr "Warhammer 40,000: Orkos"
 
@@ -157173,7 +158031,19 @@ msgid "IDS_PZSB559"
 msgstr "Songun"
 
 msgid "IDS_PZSB559_DESCR"
-msgstr "Barco para pruebas."
+msgstr ""
+"<p>En 1949, sobre la base de las fuerzas de guardia marítima del Ministerio "
+"del Interior de la República Popular Democrática de Corea, se crearon las "
+"Fuerzas Navales, subordinadas al Ministerio de Defensa. Sus filas incluían "
+"torpederas, dragaminas estadounidenses y japoneses (parte de los cuales pasó"
+" a Corea del Norte en 1948-49 junto con tripulaciones amotinadas procedentes"
+" de Corea del Sur), una división de cazasubmarinos y otros buques "
+"pequeños.</p><p class=\"p_spacing\"> </p><p>La flota de Corea del Norte "
+"también podría haberse reforzado con grandes buques: tras el fin de la "
+"Segunda Guerra Mundial, la URSS entregaba a sus aliados en China y Corea "
+"material militar capturado, incluido el de origen japonés. Por ello, entre "
+"las posibles adquisiciones podrían haber figurado destructores, cruceros e "
+"incluso acorazados.</p>"
 
 msgid "IDS_PZSB559_FULL"
 msgstr "Songun"
@@ -157182,6 +158052,27 @@ msgid "IDS_PZSB559_NUMBER"
 msgstr "1"
 
 msgid "IDS_PZSB559_YEAR"
+msgstr "1936"
+
+msgid "IDS_PZSB569"
+msgstr "Qingdi"
+
+msgid "IDS_PZSB569_DESCR"
+msgstr ""
+"El Emperador Verde en la mitología china protege el este y está asociado con"
+" el elemento madera. Su figura se relaciona a menudo con el legendario "
+"primer emperador de China, Fu Xi, un héroe cultural que, según las leyendas,"
+" enseñó a los hombres a cazar y pescar.</p><p class=\"p_spacing\"> </p><p>En"
+" la cultura china, el color verde simboliza la renovación primaveral y la "
+"vitalidad de la naturaleza."
+
+msgid "IDS_PZSB569_FULL"
+msgstr "Qingdi"
+
+msgid "IDS_PZSB569_NUMBER"
+msgstr "1"
+
+msgid "IDS_PZSB569_YEAR"
 msgstr "1944"
 
 msgid "IDS_PZSB610"
@@ -158270,6 +159161,9 @@ msgstr "152 mm/47 Mk.16 en una torreta"
 msgid "IDS_PZUA813_ART_SONGUN"
 msgstr "380 mm/52 SK C/34 en una montura Drh LC/34"
 
+msgid "IDS_PZUA814_ART_QINGDI"
+msgstr "380 mm/52 SK C/34 en montura Drh LC/34"
+
 msgid "IDS_PZUA900_D11_ART_STOCK"
 msgstr "127 mm/38 Mk.12 en una montura Mk.38"
 
@@ -158439,6 +159333,9 @@ msgid "IDS_PZUE812_ENG_CHIDI"
 msgstr "Propulsión: 120 000 CV"
 
 msgid "IDS_PZUE813_ENG_SONGUN"
+msgstr "Propulsión: 163 026 CV"
+
+msgid "IDS_PZUE814_ENG_QINGDI"
 msgstr "Propulsión: 163 026 CV"
 
 msgid "IDS_PZUE900_D11_ENG_STOCK"
@@ -158645,6 +159542,9 @@ msgstr "Chìdì"
 msgid "IDS_PZUH815_HULL_SONGUN"
 msgstr "Songun"
 
+msgid "IDS_PZUH816_HULL_QINGDI"
+msgstr "Qingdi"
+
 msgid "IDS_PZUH900_D11_HULL_STOCK"
 msgstr "Kunming"
 
@@ -158843,6 +159743,9 @@ msgstr "Mk9"
 msgid "IDS_PZUS815_SUO_SONGUN"
 msgstr "Mk9"
 
+msgid "IDS_PZUS816_SUO_QINGDI"
+msgstr "Mk9"
+
 msgid "IDS_PZUS900_D11_SUO_STOCK"
 msgstr "Mk11 mod. 1"
 
@@ -158997,6 +159900,9 @@ msgid "IDS_PZUT807_TORP_CHIDI"
 msgstr "533 mm Mk XV"
 
 msgid "IDS_PZUT808_TORP_SONGUN"
+msgstr "G7a T1"
+
+msgid "IDS_PZUT809_TORP_QINGDI"
 msgstr "G7a T1"
 
 msgid "IDS_PZUT900_D11_TORP_STOCK"
@@ -159357,12 +160263,12 @@ msgstr ""
 
 msgid "IDS_RAGE_MODE_DESCRIPTION_MAIN_GUN_ACCURACY_AUTO"
 msgstr ""
-"Acierta a la zona donde se encuentra el barco enemigo con proyectiles de la "
-"batería principal para prepararte para activar las instrucciones de "
-"combate.</p><p class=\"p_spacing\"> </p><p>Si dejas de acertar, empezarás a "
-"perder progreso de preparación.</p><p class=\"p_spacing\"> </p><p>Las "
-"instrucciones de combate se activarán automáticamente cuando el progreso "
-"alcance el 100%."
+"<p>Acierta impactos con proyectiles de la batería principal en la zona donde"
+" se encuentra el barco enemigo para preparar la activación de las "
+"instrucciones de combate.</p><p class=\"p_spacing\"> </p><p>Si dejas de "
+"acertar, empezarás a perder el progreso de preparación.</p><p "
+"class=\"p_spacing\"> </p><p>Las instrucciones de combate se activarán "
+"automáticamente cuando el progreso alcance el 100%.</p>"
 
 msgid "IDS_RAGE_MODE_DESCRIPTION_MAIN_GUN_ACCURACY_OVERRIDE_FOR_WEB"
 msgstr ""
@@ -159548,9 +160454,9 @@ msgstr ""
 
 msgid "IDS_RAGE_MODE_TRIGGER_DESCRIPTION_RIBBONACTIVATOR_AUTO"
 msgstr ""
-"<p>Impacta con proyectiles de la batería principal en los barcos enemigos "
-"para prepararte para la activación de las instrucciones de combate.</p><p "
-"class=\"p_spacing\"> </p><p>Si dejas de impactar, empezarás a perder el "
+"<p>Acierta con los proyectiles de la batería principal en los barcos "
+"enemigos para preparar la activación de las instrucciones de combate.</p><p "
+"class=\"p_spacing\"> </p><p>Si dejas de acertar, empezarás a perder el "
 "progreso de preparación.</p><p class=\"p_spacing\"> </p><p>Las instrucciones"
 " de combate se activarán automáticamente cuando el progreso alcance el "
 "100%.</p>"
@@ -160821,6 +161727,9 @@ msgstr "Aviones perdidos"
 msgid "IDS_RECEIVED_AIRPLANES_KILLED_HINT"
 msgstr "Número de aviones perdidos en esta batalla"
 
+msgid "IDS_RECEIVED_AIRPLANES_KILLED_PATROL_AIRSUP"
+msgstr "Aviones perdidos"
+
 msgid "IDS_RECEIVED_COLON"
 msgstr "Recibido:"
 
@@ -161629,9 +162538,6 @@ msgstr "%(_amount)s de la cuenta premium de Lesta"
 msgid "IDS_REWARDS_PL_WOWS_PREMIUM_TITLE"
 msgstr "%(_amount)s de la cuenta premium de Warships"
 
-msgid "IDS_REWARDS_RECEIVED"
-msgstr "Recompensas recibidas"
-
 msgid "IDS_REWARDS_SALTPETER_TITLE"
 msgstr "%(_amount)s fichas de portal"
 
@@ -161760,6 +162666,12 @@ msgstr "XP de comandante de élite"
 msgid "IDS_REWARD_ELITE_CREW_BOOK_TITLE"
 msgstr "Manual de comandante de élite"
 
+msgid "IDS_REWARD_EMOJIPACK_PCOP002_DESCRIPTION"
+msgstr "Un conjunto dedicado a la celebración del Año Nuevo lunar."
+
+msgid "IDS_REWARD_EMOJIPACK_PCOP002_TITLE"
+msgstr "Año Nuevo lunar"
+
 msgid "IDS_REWARD_EVENTUM_10_TITLE"
 msgstr "Fichas de verano"
 
@@ -161770,10 +162682,10 @@ msgid "IDS_REWARD_EVENTUM_2_TITLE"
 msgstr "Certificados de Año Nuevo"
 
 msgid "IDS_REWARD_EVENTUM_3_TITLE"
-msgstr "Ciberfichas"
+msgstr "Fichas europeas"
 
 msgid "IDS_REWARD_EVENTUM_4_TITLE"
-msgstr "Fichas de la antigua Rus"
+msgstr "Sobres rojos"
 
 msgid "IDS_REWARD_EVENTUM_5_TITLE"
 msgstr "Fragmentos de mapa"
@@ -163121,51 +164033,57 @@ msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_COMMON_GROUP_TITLE_FULL"
 msgstr " "
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_TITLE_FULL"
-msgstr "Barco premium o camuflaje permanente"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "Barco premium"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
 msgstr "Barco"
 
 msgid ""
+"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "Barco de nivel IX"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr "Nivel IX"
+
+msgid ""
 "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
-msgstr "Camuflaje permanente"
+msgstr "Barco de nivel VI–VIII"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
-msgstr "Camuflaje"
+msgstr "Nivel VI-VIII"
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_TITLE"
-msgstr "Año Nuevo lunar"
+msgstr "Pagoda Roja"
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_TITLE_QUOTES"
-msgstr "Año Nuevo lunar"
+msgstr "«Pagoda Roja»"
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_COMMON_GROUP_TITLE_FULL"
 msgstr " "
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_TITLE_FULL"
-msgstr "Barco premium o camuflaje permanente"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "Barco premium"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
 msgstr "Barco"
 
 msgid ""
+"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "Barco de nivel IX"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr "Nivel IX"
+
+msgid ""
 "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
-msgstr "Camuflaje permanente"
+msgstr "Barco de nivel VI–VIII"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
-msgstr "Camuflaje"
+msgstr "Nivel VI–VIII"
+
+msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_1_TITLE_FULL"
+msgstr " "
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_TITLE"
 msgstr "Palacio Rojo"
@@ -167740,11 +168658,11 @@ msgstr "Barco de acceso anticipado"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "Barco de nivel VIII"
+msgstr "Superbarco"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
-msgstr "Nivel VIII"
+msgstr "Superbarco"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
@@ -167756,11 +168674,11 @@ msgstr "Nivel IX"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
-msgstr "Superbarco"
+msgstr "Barco de nivel VIII"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
-msgstr "Superbarco"
+msgstr "Nivel VIII"
 
 msgid "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_TITLE"
 msgstr "Acceso anticipado"
@@ -168277,6 +169195,168 @@ msgstr "Regalo de las Grandes Casas"
 
 msgid "IDS_REWARD_LOOTBOX_PCL254_SECRET_CITY_TITLE_QUOTES"
 msgstr "«Regalo de las Grandes Casas»"
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_TITLE_FULL"
+msgstr "Contenedor"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "Contenedor"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "Contenedor"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "Contenedor"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_TITLE"
+msgstr "Cargamento valioso"
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_TITLE_QUOTES"
+msgstr "Cargamento valioso"
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_TITLE_FULL"
+msgstr "Oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "10 000 de oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "1000 de oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "250 de oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_1_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_TITLE"
+msgstr "Alijo dorado"
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_TITLE_QUOTES"
+msgstr "Alijo dorado"
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_TITLE_FULL"
+msgstr "Oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "50 000 de oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "2500 de oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "500 de oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_1_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_TITLE"
+msgstr "Tesoro dorado"
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_TITLE_QUOTES"
+msgstr "Tesoro dorado"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_TITLE_FULL"
+msgstr "Oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "500 000 de oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "15 000 de oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "1 500 de oro"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_1_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_TITLE"
+msgstr "Montañas de oro"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_TITLE_QUOTES"
+msgstr "Montañas de oro"
 
 msgid "IDS_REWARD_MAP_UNLOCK_DESCRIPTION"
 msgstr "Acceso al mapa «Último puerto» en las batallas."
@@ -169577,6 +170657,9 @@ msgstr "Cohetes"
 msgid "IDS_ROCKETS_AIRSUP"
 msgstr "Cohetes"
 
+msgid "IDS_ROCKETS_PATROL_AIRSUP"
+msgstr "Misiles"
+
 msgid "IDS_ROCKETS_RELEASED"
 msgstr "Cohetes lanzados"
 
@@ -169661,11 +170744,6 @@ msgstr "Blindaje del aparato de gobierno"
 
 msgid "IDS_RUDDERTOP"
 msgstr "Cubierta del aparato de gobierno"
-
-msgid "IDS_RULES_DESCRIPTION_DIVIDED_SHIP_RESTRICTIONS"
-msgstr ""
-"El modo estará disponible dos veces durante la temporada: la primera vez, "
-"para barcos de nivel IX–X; la segunda, para barcos de nivel VIII–IX."
 
 msgid "IDS_RUMBLE"
 msgstr "Rumble"
@@ -170003,6 +171081,9 @@ msgid "IDS_SAVE_CHANGES_QUESTION"
 msgstr "¿Guardar cambios?"
 
 msgid "IDS_SAVE_DOGTAG"
+msgstr "Guardar"
+
+msgid "IDS_SAVE_EMOJI"
 msgstr "Guardar"
 
 msgid "IDS_SAVE_PASSWORD"
@@ -170511,7 +171592,7 @@ msgstr ""
 "sus barcos"
 
 msgid "IDS_SCENARIO_TASKS_TAB"
-msgstr "Misiones"
+msgstr "Características de la batalla"
 
 msgid "IDS_SCENARIO_TRIALS_TEST"
 msgstr "Escenario de prueba"
@@ -174323,6 +175404,12 @@ msgstr "Tipo de bomba"
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_BOMB_PIERCING_HE"
 msgstr "Capacidad de penetración del blindaje"
 
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_DAMAGE_DEPTHCHARGE"
+msgstr "Ataque aéreo (cargas de profundidad)"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_DAMAGE_HE"
+msgstr "Ataque aéreo (bombas AE)"
+
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_GROUPS"
 msgstr "Grupos aéreos"
 
@@ -174350,20 +175437,23 @@ msgstr "Tiempo de recarga"
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SMOKE_PARAMS_TITLE"
 msgstr "Cortina de humo"
 
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DEPTHCHARGE"
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DAMAGE_DEPTHCHARGE"
 msgstr "Bombas de profundidad (DC)"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DAMAGE_HE"
+msgstr "Bombas altamente explosivas (AE)"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_FIGHTER"
 msgstr "Interceptores"
 
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_HE"
-msgstr "Bombas altamente explosivas (AE)"
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_PATROL_DIVE_HE"
+msgstr "Bombarderos en patrulla (AE)"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_PATROL_FIGHTER_HE"
+msgstr "Aviones de ataque en patrulla (AE)"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SCOUT"
 msgstr "Exploradores de escolta"
-
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SEAMINE"
-msgstr "Campo de minas"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SMOKE"
 msgstr "Aviones de humo"
@@ -174665,6 +175755,12 @@ msgstr "Cargas de profundidad"
 msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_BLOW_TIME"
 msgstr "Tiempo hasta la explosión"
 
+msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_BURN_PROB"
+msgstr "Probabilidad de causar un incendio en el objetivo"
+
+msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_FLOOD_PROB"
+msgstr "Probabilidad de causar inundaciones"
+
 msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_GUNS_COUNT"
 msgstr "Monturas de AWS"
 
@@ -174933,6 +176029,9 @@ msgstr "Minas por avión"
 msgid "IDS_SHIP_PARAM_MINES_DAMAGE"
 msgstr "Daño máximo de una mina"
 
+msgid "IDS_SHIP_PARAM_MINES_FLOOD_PROB"
+msgstr "Probabilidad de causar inundaciones"
+
 msgid "IDS_SHIP_PARAM_MISSILES_ALPHA_CHARGES"
 msgstr "Misiles autoguiados"
 
@@ -175106,7 +176205,7 @@ msgid "IDS_SHIP_PARAM_PRIORITY_SECTOR"
 msgstr "Sector prioritario"
 
 msgid "IDS_SHIP_PARAM_PTZDAMAGEPROB"
-msgstr "Protección contra torpedos. Reducción de daño"
+msgstr "Protección antitorpedos (PAT)"
 
 msgid "IDS_SHIP_PARAM_PTZFLOODPROB"
 msgstr "Protección contra torpedos. Reducción del riesgo de inundación"
@@ -175372,6 +176471,9 @@ msgstr "Distancia de armamento de torpedo"
 msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_DAMAGE"
 msgstr "Daño máximo del torpedo"
 
+msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_FLOOD_PROB"
+msgstr "Probabilidad de causar inundaciones"
+
 msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_SPEED"
 msgstr "Velocidad de torpedos de aviones"
 
@@ -175485,6 +176587,9 @@ msgstr "No se puede lanzar a profundidad máxima"
 
 msgid "IDS_SHIP_PARAM_TORPEDO_DRUM_SHOT_DELAY"
 msgstr "Tiempo de recarga de un torpedo"
+
+msgid "IDS_SHIP_PARAM_TORPEDO_FLOOD_PROB"
+msgstr "Probabilidad de causar inundaciones"
 
 msgid "IDS_SHIP_PARAM_TORPEDO_GUN"
 msgstr "Tubos lanzatorpedos"
@@ -175848,11 +176953,6 @@ msgstr "El barco está listo para la investigación"
 msgid "IDS_SHIP_RENT_CREW_HINT"
 msgstr "Comandante de barco en alquiler durante %(_timeLeft)s"
 
-msgid "IDS_SHIP_RENT_TIME_IS_UP_TOOLTIP"
-msgstr ""
-"El barco se eliminará de tu cuenta después de que dejes una batalla o "
-"cambies tu estado a «No listo»"
-
 msgid "IDS_SHIP_RENT_UNTIL_ZERO"
 msgstr "El alquiler del barco caduca pronto"
 
@@ -176080,12 +177180,12 @@ msgstr "Universal"
 
 msgid "IDS_SHIP_ROLE_DD_UNIVERSAL_DESC"
 msgstr ""
-"El armamento principal y los torpedos de estos barcos son igualmente "
-"efectivos.</p><p class=\"p_spacing\"> </p><p>Flanquea a los enemigos para "
-"realizar los ataques de torpedos más efectivos. Cubre a los aliados con "
-"fuego del armamento principal. Captura áreas clave, recoge potenciadores y "
-"lucha por otras zonas importantes en el campo de batalla. Realiza "
-"reconocimiento para los aliados."
+"<p>La batería principal y los torpedos de estos barcos son igual de "
+"eficaces.</p><p class=\"p_spacing\"> </p><p>Flanquea a los enemigos para "
+"realizar los ataques de torpedos más eficaces. Cubre a los aliados con el "
+"fuego de la batería principal. Captura puntos de control, recoge mejoras y "
+"lucha por otras zonas importantes del campo de batalla. Realiza labores de "
+"reconocimiento para los aliados.</p>"
 
 msgid "IDS_SHIP_ROLE_DETAILED_COLON"
 msgstr "Tu rol:"
@@ -176261,12 +177361,6 @@ msgstr "Cargas de profundidad"
 
 msgid "IDS_SHOOT_DEPTH_CHARGES_PREF_TOOLTIP_DESCRIPTION"
 msgstr "Lanzar cargas de profundidad."
-
-msgid "IDS_SHOOT_MANUAL_AIR_DEFENSE"
-msgstr "Barrera antiaérea"
-
-msgid "IDS_SHOOT_MANUAL_AIR_DEFENSE_PREF_TOOLTIP_DESCRIPTION"
-msgstr "Activar cortina AA"
 
 msgid "IDS_SHOOT_SHIFT_BONUS_CHANGED"
 msgstr "Se ha activado la habilidad «Desinformador»"
@@ -176782,9 +177876,9 @@ msgstr " "
 
 msgid "IDS_SKILL_DESC_DEFENSE_CRIT_PROBABILITY"
 msgstr ""
-"Se reduce la probabilidad de que queden inutilizadas las torretas de la "
-"batería principal y de calibre medio, los tubos lanzatorpedos, las máquinas "
-"de gobierno y el motor"
+"Se reduce la probabilidad de inutilizar las torretas de calibre principal y "
+"medio, los tubos lanzatorpedos, el sonar, los mecanismos de gobierno y el "
+"motor."
 
 msgid "IDS_SKILL_DESC_DEFENSE_HP"
 msgstr " "
@@ -178014,6 +179108,9 @@ msgstr "Fredrik Henrik af Chapman"
 
 msgid "IDS_SOUND_MOD_HANDZO"
 msgstr "Yuki Gyokuro"
+
+msgid "IDS_SOUND_MOD_HARALD_LEGEND"
+msgstr "Harald Hardråde"
 
 msgid "IDS_SOUND_MOD_HIGHSCHOOLFLEET_AKENO_MASHIRO"
 msgstr "HSF Akeno Misaki"
@@ -179318,8 +180415,8 @@ msgstr "En este momento no puedes aterrizar el escuadrón"
 msgid "IDS_SQUADRON_CANT_SWITCH_TO_SHIP"
 msgstr "Ahora no puedes regresar al portaaviones"
 
-msgid "IDS_SQUADRON_SUPPORT"
-msgstr "Escuadrilla de apoyo"
+msgid "IDS_SQUADRON_TARGET_ALERT"
+msgstr "EN EL PUNTO DE MIRA DE LAS ESCUADRILLAS DE SERVICIO"
 
 msgid "IDS_SSCASEMATE"
 msgstr "Enchapado"
@@ -179445,6 +180542,9 @@ msgstr "entra en una batalla con al menos 1 mejora montada en tu barco"
 msgid "IDS_SSE_CONDITIONS_BATTLE_WITH_MODERNIZATION_SHORT"
 msgstr "Entra en una batalla con una mejora"
 
+msgid "IDS_SSE_CONDITIONS_CAMOBOOST_USED_HEADER"
+msgstr "Usa bonificaciones económicas en batalla"
+
 msgid "IDS_SSE_CONDITIONS_COMPLETE_CHAIN_SHORT"
 msgstr "completa las cadenas"
 
@@ -179511,6 +180611,18 @@ msgstr "Gana galones"
 msgid "IDS_SSE_CONDITIONS_GO_INTO_BATTLE_SHORT"
 msgstr "entra en batalla"
 
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_CREW"
+msgstr "Comandantes"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_CURRENCY"
+msgstr "Recursos"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_LOOTBOX"
+msgstr "Contenedores"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_SHIP"
+msgstr "Barcos"
+
 msgid "IDS_SSE_CONDITIONS_IN_DIVISION_MEMBER_TYPE_ANY"
 msgstr "luchando en una división creada en el puerto"
 
@@ -179534,11 +180646,20 @@ msgstr "Monta un camuflaje en tu barco"
 msgid "IDS_SSE_CONDITIONS_IS_CLAN_APPLY"
 msgstr "Únete a un clan"
 
+msgid "IDS_SSE_CONDITIONS_IS_CREW_RECEIVED_HEADER"
+msgstr "Consigue comandantes"
+
 msgid "IDS_SSE_CONDITIONS_IS_DECAL_INSTALLED"
 msgstr "Monta la calcomanía en tu barco"
 
+msgid "IDS_SSE_CONDITIONS_IS_DECAL_RECEIVED_HEADER"
+msgstr "Consigue calcomanías"
+
 msgid "IDS_SSE_CONDITIONS_IS_ECOBOOST_INSTALLED"
 msgstr "Monta una bonificación económica en tu barco"
+
+msgid "IDS_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_HEADER"
+msgstr "Consigue bonificaciones económicas"
 
 msgid "IDS_SSE_CONDITIONS_IS_FREE_XP_EXPLORE"
 msgstr "Desarrolla un barco o módulo con XP libre"
@@ -179546,8 +180667,32 @@ msgstr "Desarrolla un barco o módulo con XP libre"
 msgid "IDS_SSE_CONDITIONS_IS_INVOICE_SELL"
 msgstr "Vende artículos por %(count)s plata"
 
+msgid "IDS_SSE_CONDITIONS_IS_LOOTBOX_OPEN_HEADER"
+msgstr "Abre contenedores"
+
 msgid "IDS_SSE_CONDITIONS_IS_MODERNIZATION_INSTALLED"
 msgstr "Monta una mejora en tu barco"
+
+msgid "IDS_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_HEADER"
+msgstr "Consigue mejoras"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_HEADER"
+msgstr "Obtén y gasta recursos"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_MULTI"
+msgstr "Recibe %(count)s uds. de cualquier recurso de la lista"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_SINGLE"
+msgstr "Recibe recursos:"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_HEADER"
+msgstr "Obtén y gasta recursos"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_MULTI"
+msgstr "Gasta %(count)s uds. de cualquier recurso de la lista"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_SINGLE"
+msgstr "Gasta recursos:"
 
 msgid "IDS_SSE_CONDITIONS_IS_MY_CREW_SKILL_LEARNED"
 msgstr "Domina una habilidad de comandante"
@@ -179558,8 +180703,29 @@ msgstr "en el %(shipClass)s %(nation)s%(level)s"
 msgid "IDS_SSE_CONDITIONS_IS_MY_SHIP_UPGRADEABLE"
 msgstr "en el %(shipClass)s %(nation)s%(level)s desarrollable"
 
+msgid "IDS_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_HEADER"
+msgstr "Consigue camuflajes"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_SINGLE"
+msgstr "Desarrolla un barco"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_EXPLORED_HEADER"
+msgstr "Desarrolla barcos"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_SINGLE"
+msgstr "Consigue un barco:"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_RECEIVED_HEADER"
+msgstr "Consigue barcos"
+
 msgid "IDS_SSE_CONDITIONS_IS_SIGNALS_INSTALLED"
 msgstr "Monta una señal en tu barco"
+
+msgid "IDS_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_HEADER"
+msgstr "Consigue señales"
+
+msgid "IDS_SSE_CONDITIONS_IS_SLOT_RECEIVED_HEADER"
+msgstr "Consigue ranuras libres"
 
 msgid "IDS_SSE_CONDITIONS_KILL_SHIP_BY_ALL_MISSILES"
 msgstr "con cohetes de barco"
@@ -179669,6 +180835,9 @@ msgstr "Causa una inundación en %(shipClass)s %(nation)s%(level)s"
 
 msgid "IDS_SSE_CONDITIONS_SHIP_START_FLOOD_SHORT"
 msgstr "Inundación en el barco"
+
+msgid "IDS_SSE_CONDITIONS_SIGNALS_USED_HEADER"
+msgstr "Usa señales en batallas"
 
 msgid "IDS_SSE_CONDITIONS_SPOT_PLANES_SHORT"
 msgstr "detecta aviones enemigos antes que nadie"
@@ -180097,6 +181266,9 @@ msgstr ""
 
 msgid "IDS_SSE_TAG_INFO_REFRESHABLE"
 msgstr "Misiones de combate que se actualizan con regularidad."
+
+msgid "IDS_SSE_TASKS"
+msgstr "Tareas prioritarias"
 
 msgid "IDS_SSE_TASK_RESTRICTIONS"
 msgstr "Criterios de finalización"
@@ -180667,6 +181839,9 @@ msgstr "Selecciona una operación para empezar a completar misiones."
 msgid "IDS_STRATEGIC_ACTIONS_TASK"
 msgstr "Tareas"
 
+msgid "IDS_STRATEGIC_ACTIONS_TASKS"
+msgstr "Operaciones estratégicas"
+
 msgid "IDS_STRATEGIC_ACTIONS_TASK_CURRENT"
 msgstr "Misión en curso"
 
@@ -180722,9 +181897,6 @@ msgstr "Por completarla"
 
 msgid "IDS_STRATEGIC_ACTIONS_TERRITORY_TASKS_TOOLTIP_POINTS_SINGLE"
 msgstr "Por cumplir las condiciones"
-
-msgid "IDS_STRATEGIC_ACTIONS_TERRITORY_TASKS_TOOLTIP_TITLE_SECONDARY"
-msgstr "Obtención de puntos"
 
 msgid "IDS_STRATEGIC_ACTIONS_TOOLTIP_TILL_NEXT_REWARD"
 msgstr "Hasta la próxima recompensa:"
@@ -180973,6 +182145,9 @@ msgid "IDS_SUBST_NTH_RANKED_SEASON_STARTS_IN"
 msgstr ""
 "Tiempo que falta para que empiece la temporada %(_seasonId)s: "
 "%(_timeTillStart)s"
+
+msgid "IDS_SUBST_QUESTS_TIMER_TILL_END"
+msgstr "Tiempo hasta el fin del evento: %(_timeLeft)s"
 
 msgid "IDS_SUBST_RANKED_SEASON_ENDS_IN"
 msgstr "Tiempo que falta para que acabe la temporada: %(_timeLeft)s"
@@ -181473,6 +182648,24 @@ msgstr "Barcos destruidos"
 msgid "IDS_SYS_MSG_BATTLE_STATS_TAKEN_TILL_BATTLE"
 msgstr "Has recibido por la batalla"
 
+msgid "IDS_SYS_MSG_BETTING_CLAIMED"
+msgstr "Recompensas por completar la prueba"
+
+msgid "IDS_SYS_MSG_BETTING_COMPLETED"
+msgstr "Prueba completada"
+
+msgid "IDS_SYS_MSG_BETTING_FAILED"
+msgstr "No se cumplieron las condiciones de la prueba"
+
+msgid "IDS_SYS_MSG_BETTING_FAILED_DESCRIPTION"
+msgstr "Se han agotado los intentos para completar la prueba"
+
+msgid "IDS_SYS_MSG_BETTING_SKIPPED"
+msgstr "Intento de completar la prueba finalizado"
+
+msgid "IDS_SYS_MSG_BETTING_SKIPPED_DESCRIPTION"
+msgstr "Progreso de la prueba restablecido"
+
 msgid "IDS_SYS_MSG_BET_CANCELED"
 msgstr "Puja cancelada"
 
@@ -181493,6 +182686,9 @@ msgstr "Compra"
 
 msgid "IDS_SYS_MSG_BOUGHT_BARRACKS_SPACE"
 msgstr "Puestos en la reserva comprados"
+
+msgid "IDS_SYS_MSG_BOUGHT_BETTING"
+msgstr "Prueba comprada"
 
 msgid "IDS_SYS_MSG_BOUGHT_BP_POINTS"
 msgstr "Puntos de Pase de batalla comprados"
@@ -181539,6 +182735,9 @@ msgstr "XP de comandante de élite comprada"
 msgid "IDS_SYS_MSG_BOUGHT_ELITE_CREW_BOOK"
 msgstr "Manual de comandante de élite comprado"
 
+msgid "IDS_SYS_MSG_BOUGHT_EMOJI_PACK"
+msgstr "Conjunto de reacciones comprado"
+
 msgid "IDS_SYS_MSG_BOUGHT_ENSIGN"
 msgstr "Banderas compradas"
 
@@ -181552,7 +182751,7 @@ msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_2"
 msgstr "Certificados de Año Nuevo comprados"
 
 msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_3"
-msgstr "Ciberfichas compradas"
+msgstr "Fichas europeas compradas"
 
 msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_4"
 msgstr "Fichas rusas antiguas compradas"
@@ -181816,7 +183015,7 @@ msgid "IDS_SYS_MSG_DENUNCIATIONS_ACCEPTED"
 msgstr "¡Se ha recibido tu queja!"
 
 msgid "IDS_SYS_MSG_DIGEST_SCREEN"
-msgstr "¡Bienvenido de nuevo!"
+msgstr "Resumen"
 
 msgid "IDS_SYS_MSG_DISMISSED_DIVISION"
 msgstr "División disuelta"
@@ -181989,12 +183188,6 @@ msgstr "Nivel superado en el evento «Defensa de Lukomorye»"
 msgid "IDS_SYS_MSG_META_EVENT_THRESHOLD_REWARD"
 msgstr "Recompensas del evento «Defensa de Lukomorie»"
 
-msgid "IDS_SYS_MSG_NEWBIE_PROGRESSION_REWARDED"
-msgstr "Nivel de Cursos navales completado"
-
-msgid "IDS_SYS_MSG_NEWBIE_QUEST_REWARDED"
-msgstr "Misión de los Cursos navales completada"
-
 msgid "IDS_SYS_MSG_NEW_BATTLEPASS_LEVEL_REACHED"
 msgstr "Nuevo nivel del Pase de batalla desbloqueado"
 
@@ -182049,6 +183242,18 @@ msgstr "Noticia"
 msgid "IDS_SYS_MSG_PROMO_SCREEN_NOT_AVAILABLE"
 msgstr "Noticia no disponible"
 
+msgid "IDS_SYS_MSG_QUESTS_PROGRESSION_REWARDED_DEFAULT"
+msgstr "Nivel de los cursos navales superado"
+
+msgid "IDS_SYS_MSG_QUESTS_PROGRESSION_REWARDED_EVENT"
+msgstr "Nivel superado en el evento «%(_title)s»"
+
+msgid "IDS_SYS_MSG_QUEST_REWARDED_DEFAULT"
+msgstr "Tarea de los cursos navales completada"
+
+msgid "IDS_SYS_MSG_QUEST_REWARDED_EVENT"
+msgstr "Recompensa por completar la misión de combate recibida"
+
 msgid "IDS_SYS_MSG_RANK_REMAINING_REWARDS"
 msgstr "Recompensas de la liga completada"
 
@@ -182066,6 +183271,9 @@ msgstr "Colección recibida"
 
 msgid "IDS_SYS_MSG_RECEIVED_BARRACKS_SPACE"
 msgstr "Puestos en la reserva recibidos"
+
+msgid "IDS_SYS_MSG_RECEIVED_BETTING"
+msgstr "Prueba recibida"
 
 msgid "IDS_SYS_MSG_RECEIVED_BP_POINTS"
 msgstr "Puntos de Pase de batalla recibidos"
@@ -182115,6 +183323,9 @@ msgstr "XP de comandante de élite recibida"
 msgid "IDS_SYS_MSG_RECEIVED_ELITE_CREW_BOOK"
 msgstr "Manual de comandante de élite obtenido"
 
+msgid "IDS_SYS_MSG_RECEIVED_EMOJI_PACK"
+msgstr "Conjunto de reacciones recibido"
+
 msgid "IDS_SYS_MSG_RECEIVED_ENSIGN"
 msgstr "Banderas recibidas"
 
@@ -182128,7 +183339,7 @@ msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_2"
 msgstr "Certificados de Año Nuevo recibidos"
 
 msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_3"
-msgstr "Ciberfichas recibidas"
+msgstr "Fichas europeas recibidas"
 
 msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_4"
 msgstr "Fichas rusas antiguas recibidas"
@@ -182423,6 +183634,9 @@ msgstr "Recompensas de la bodega recibidas"
 msgid "IDS_SYS_MSG_SOLD"
 msgstr "Vender"
 
+msgid "IDS_SYS_MSG_SOLD_BETTING"
+msgstr "Desafío vendido"
+
 msgid "IDS_SYS_MSG_SOLD_CAMOBOOST"
 msgstr "Bonificaciones económicas vendidas"
 
@@ -182552,6 +183766,12 @@ msgstr "Nivel superado en el evento «Waffenträger: Aislamiento»"
 msgid "IDS_SYS_MSG_WAFFENTRAGER_THRESHOLD_REWARDS"
 msgstr "Recompensas del evento «Waffenträger: Aislamiento»"
 
+msgid "IDS_SYS_MSG_WEB_BROWSER_ERROR_COMMON_DESCRIPTION"
+msgstr "Se ha producido un error. Vuelve a intentarlo más tarde."
+
+msgid "IDS_SYS_MSG_WEB_BROWSER_ERROR_COMMON_HEADER"
+msgstr "Error"
+
 msgid "IDS_SYS_MSG_WRITTEN_OFF"
 msgstr "Inventario eliminado"
 
@@ -182609,6 +183829,9 @@ msgstr "XP de comandante de élite eliminada"
 msgid "IDS_SYS_MSG_WRITTEN_OFF_ELITE_CREW_BOOK"
 msgstr "Manual de comandante de élite eliminado"
 
+msgid "IDS_SYS_MSG_WRITTEN_OFF_EMOJI_PACK"
+msgstr "Conjunto de reacciones eliminado"
+
 msgid "IDS_SYS_MSG_WRITTEN_OFF_ENSIGN"
 msgstr "Banderas eliminadas"
 
@@ -182622,7 +183845,7 @@ msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_2"
 msgstr "Certificados de Año Nuevo eliminados"
 
 msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_3"
-msgstr "Ciberfichas eliminadas"
+msgstr "Fichas europeas eliminadas"
 
 msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_4"
 msgstr "Fichas rusas antiguas eliminadas"
@@ -182887,6 +184110,9 @@ msgstr "Número de impactos y daño recibido por minas"
 
 msgid "IDS_TAKEN_OTHER_HINT"
 msgstr "Daño recibido por incendios, inundaciones y embestidas"
+
+msgid "IDS_TAKEN_PATROL_AIRSUP_HINT"
+msgstr "Daño recibido de las escuadrillas de patrulla"
 
 msgid "IDS_TAKEN_ROCKETS_HINT"
 msgstr "Número de golpes y daño recibido de cohetes"
@@ -183215,6 +184441,14 @@ msgstr ""
 "class=\"p_spacing\"> </p><p>Se tiene en cuenta el número total de impactos "
 "de los tres tipos de armamento.</p>"
 
+msgid "IDS_TALENT_PWW010_DAMAGE_27"
+msgstr "Maestro de tiro en salvas"
+
+msgid "IDS_TALENT_PWW010_DAMAGE_27_DESCRIPTION"
+msgstr ""
+"Se activa 1 vez por batalla al recibir 2 000 000 uds. de daño potencial, si "
+"el barco dispone de tiro en salvas."
+
 msgid "IDS_TALENT_PWW010_RIBBONS_11"
 msgstr "Experto en armamento de torpedos"
 
@@ -183227,6 +184461,30 @@ msgstr "Experto en cañones AA"
 
 msgid "IDS_TALENT_PWW010_RIBBONS_16_DESCRIPTION"
 msgstr "Se activa una vez por batalla tras derribar 20 aviones hostiles."
+
+msgid "IDS_TALENT_PWW013_DAMAGE_23"
+msgstr "Fervor de combate"
+
+msgid "IDS_TALENT_PWW013_DAMAGE_23_DESCRIPTION"
+msgstr ""
+"Se activa 2 veces por batalla al infligir 85 000 uds. de daño con los "
+"cañones de la batería principal."
+
+msgid "IDS_TALENT_PWW013_RIBBONS_10"
+msgstr "Botín de combate"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_10_DESCRIPTION"
+msgstr ""
+"Se activa 1 vez por batalla al obtener 3 cintas «Destruido» o «Contribución "
+"a la destrucción»."
+
+msgid "IDS_TALENT_PWW013_RIBBONS_26"
+msgstr "Experto en incursiones aéreas"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_26_DESCRIPTION"
+msgstr ""
+"Se activa 1 vez por batalla al obtener 12 cintas «Incendio provocado» y si "
+"el barco dispone de ataque aéreo (AE)."
 
 msgid "IDS_TALENT_PXW172_DAMAGE_8_20_21"
 msgstr "Ágil"
@@ -183405,10 +184663,20 @@ msgid "IDS_TASK_UNSUITABLE_BATTLE"
 msgstr "Selecciona un tipo de batalla adecuado"
 
 msgid "IDS_TASK_UNSUITABLE_BATTLE_AND_SHIP"
-msgstr "Selecciona un tipo adecuado de batalla y barco"
+msgstr "Selecciona un tipo de batalla y un barco adecuados"
+
+msgid "IDS_TASK_UNSUITABLE_BATTLE_AND_SHIP_IN_BATTLE"
+msgstr ""
+"No se puede completar con el barco seleccionado en este tipo de batalla"
+
+msgid "IDS_TASK_UNSUITABLE_BATTLE_IN_BATTLE"
+msgstr "No se puede completar en este tipo de batalla"
 
 msgid "IDS_TASK_UNSUITABLE_SHIP"
 msgstr "Selecciona un barco adecuado"
+
+msgid "IDS_TASK_UNSUITABLE_SHIP_IN_BATTLE"
+msgstr "No se puede completar con el barco seleccionado"
 
 msgid "IDS_TASK_UPPER"
 msgstr "Misión"
@@ -183456,7 +184724,7 @@ msgid "IDS_TEAM_STRUCTURE"
 msgstr "Miembros del equipo"
 
 msgid "IDS_TEAM_TASKS"
-msgstr "Misiones"
+msgstr "Características de la batalla"
 
 msgid "IDS_TELEGRAPH_ANGLE_0"
 msgstr "0"
@@ -185683,20 +186951,23 @@ msgstr ""
 "Parámetro que refleja la efectividad de la defensa del barco ante ataques "
 "aéreos"
 
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DEPTHCHARGE"
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DAMAGE_DEPTHCHARGE"
+msgstr "Escuadrón"
+
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DAMAGE_HE"
 msgstr "Escuadrón"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_FIGHTER"
 msgstr "Escuadrilla de apoyo"
 
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_HE"
-msgstr "Escuadrón"
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_PATROL_DIVE_HE"
+msgstr "Escuadrón de patrulla"
+
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_PATROL_FIGHTER_HE"
+msgstr "Escuadrón de patrulla"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SCOUT"
 msgstr "Escuadrilla de apoyo"
-
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SEAMINE"
-msgstr "Escuadrón"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SMOKE"
 msgstr "Escuadrilla de apoyo"
@@ -185959,6 +187230,12 @@ msgid "IDS_TOOLTIP_DEPTH_CHARGE_BLOW_TIME"
 msgstr ""
 "Tiempo tras el cual las cargas de profundidad detonarán automáticamente"
 
+msgid "IDS_TOOLTIP_DEPTH_CHARGE_BURN_PROB"
+msgstr "Probabilidad de provocar un incendio en el enemigo al impactar."
+
+msgid "IDS_TOOLTIP_DEPTH_CHARGE_FLOOD_PROB"
+msgstr "Probabilidad de provocar una inundación en el enemigo al impactar."
+
 msgid "IDS_TOOLTIP_DEPTH_CHARGE_MAX_BOMB_DAMAGE"
 msgstr "Daño máximo de las cargas de profundidad."
 
@@ -186183,8 +187460,9 @@ msgstr "Resumen de tus resultados de batalla y logros de todos los tiempos."
 
 msgid "IDS_TOOLTIP_PTZDAMAGEPROB"
 msgstr ""
-"Reduce el daño recibido cuando los torpedos alcanzan la protección contra "
-"torpedos del barco."
+"Se encuentra en la parte central del barco. Un torpedo que impacte en la "
+"zona protegida inflige daño reducido y tiene una probabilidad reducida de "
+"causar inundación."
 
 msgid "IDS_TOOLTIP_PTZFLOODPROB"
 msgstr ""
@@ -188247,8 +189525,8 @@ msgstr "Puedes conseguir hasta tres contenedores con recompensas cada día."
 msgid "IDS_UNLOCKS_7"
 msgstr "Compra nuevos artículos valiosos en la Armería."
 
-msgid "IDS_UNLOCKS_9"
-msgstr "Completa misiones de combate y consigue recompensas valiosas."
+msgid "IDS_UNLOCKS_908"
+msgstr "Completa misiones de combate y obtén valiosas recompensas."
 
 msgid "IDS_UNLOCKS_DESCRIPTION_11"
 msgstr ""
@@ -188430,7 +189708,7 @@ msgstr ""
 "más.</p><p class=\"p_spacing\"> </p><p>Para ir a la Armería, haz clic en la "
 "pestaña del mismo nombre.</p>"
 
-msgid "IDS_UNLOCKS_DESCRIPTION_9"
+msgid "IDS_UNLOCKS_DESCRIPTION_908"
 msgstr ""
 "<p>Completa misiones de combate y obtén valiosas recompensas.</p><p "
 "class=\"p_spacing\"> </p><p>Para ver la lista de misiones disponibles, ve a "
@@ -188498,8 +189776,8 @@ msgstr "<body>Ahora tienes acceso a<br/><h3>Contenedores</h3></body>"
 msgid "IDS_UNLOCKS_LEVEL_UP_7"
 msgstr "<body>Ahora tienes acceso a<br/><h3>Almirantazgo</h3></body>"
 
-msgid "IDS_UNLOCKS_LEVEL_UP_9"
-msgstr "<body>Se te han desbloqueado<br/><h3>Misiones de combate</h3></body>"
+msgid "IDS_UNLOCKS_LEVEL_UP_908"
+msgstr "<body>Ahora tienes acceso a<br/><h3>Misiones de combate</h3></body>"
 
 msgid "IDS_UNLOCKS_TITLE_11"
 msgstr "Bonificaciones económicas"
@@ -188552,7 +189830,7 @@ msgstr "Contenedores"
 msgid "IDS_UNLOCKS_TITLE_7"
 msgstr "Armería"
 
-msgid "IDS_UNLOCKS_TITLE_9"
+msgid "IDS_UNLOCKS_TITLE_908"
 msgstr "Misiones de combate"
 
 msgid "IDS_UNLOCK_ADDITIONAL_SKILL_SET_BUTTON_LABEL"
@@ -190463,15 +191741,6 @@ msgstr "Ir a la pantalla de Misiones de combate y progreso"
 msgid "IDS_WT_PROGRESS_TOOLTIP_STATUS_WARNING"
 msgstr "No tienes suficientes llaves de activación para entrar en batalla"
 
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_STATUS_CLAIM_REWARDS"
-msgstr "Pulsa «Recoger recompensas» para obtener las recompensas"
-
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_STATUS_NOT_CLAIMED"
-msgstr "Se te ofrecerá elegir entre dos recompensas:"
-
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_TITLE"
-msgstr "Selección de recompensa"
-
 msgid "IDS_WT_TAGS_BOTOMANCER_CAN_SUMMON_AUTOMATONS"
 msgstr ""
 "Puede invocar autómatas que luchan por ti y otorgan bonificaciones a tu "
@@ -190641,9 +191910,6 @@ msgid "IDS_YOU_MOVED_INTO_SPECTATORS_MODE"
 msgstr ""
 "No quedan barcos aliados en la batalla. Has pasado al modo Espectador."
 
-msgid "IDS_YOU_MOVED_INTO_SPECTATORS_MODE_KEY_BATTLE"
-msgstr "Tu batalla ha acabado. Has pasado al modo Espectador."
-
 msgid "IDS_YOU_SENT_TOO_MANY_INVITES"
 msgstr "Has enviado demasiadas invitaciones."
 
@@ -190671,6 +191937,9 @@ msgstr "Yuriy Vorobyev"
 
 msgid "IDS_YU_CHENG"
 msgstr "Yu Cheng"
+
+msgid "IDS_ZARREN_ANIME"
+msgstr "Zarren"
 
 msgid "IDS_ZERO_CONSUMABLES_INFO"
 msgstr ""
@@ -191361,11 +192630,6 @@ msgid_plural "IDS_PL_RANK_STARS"
 msgstr[0] "%s estrella"
 msgstr[1] "%s estrellas"
 
-msgid "IDS_PL_RENT_STATUS_TIME_LEFT"
-msgid_plural "IDS_PL_RENT_STATUS_TIME_LEFT"
-msgstr[0] "El alquiler finaliza en %(_days)d día"
-msgstr[1] "El alquiler finaliza en %(_days)d días"
-
 msgid "IDS_PL_REWARD"
 msgid_plural "IDS_PL_REWARD"
 msgstr[0] "<body>Y <h3>%(rewardCount)s</h3> recompensa más</body>"
@@ -191421,6 +192685,11 @@ msgid_plural "IDS_PL_SLOTS"
 msgstr[0] "espacio"
 msgstr[1] "espacios"
 
+msgid "IDS_PL_SLOTS_QUOTES"
+msgid_plural "IDS_PL_SLOTS_QUOTES"
+msgstr[0] "espacio libre"
+msgstr[1] "espacios libres"
+
 msgid "IDS_PL_SQUADRONS"
 msgid_plural "IDS_PL_SQUADRONS"
 msgstr[0] "escuadrón"
@@ -191445,6 +192714,17 @@ msgid "IDS_PL_SSE_CONDITIONS_BATTLE_ACHIEVEMENTS_ANY"
 msgid_plural "IDS_PL_SSE_CONDITIONS_BATTLE_ACHIEVEMENTS_ANY"
 msgstr[0] "consigue %(count)s logro"
 msgstr[1] "consigue %(count)s logros"
+
+msgid "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_DEFAULT"
+msgstr[0] "Usa %(count)s bonificación económica de cualquier tipo en combate"
+msgstr[1] ""
+"Usa %(count)s bonificaciones económicas de cualquier tipo en combate"
+
+msgid "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_RARITIES"
+msgstr[0] "Usa %(count)s %(rarities)s bonificación económica en combate"
+msgstr[1] "Usa %(count)s %(rarities)s bonificaciones económicas en combate"
 
 msgid "IDS_PL_SSE_CONDITIONS_COMPLETE_CHAIN"
 msgid_plural "IDS_PL_SSE_CONDITIONS_COMPLETE_CHAIN"
@@ -191486,10 +192766,132 @@ msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CAMPAIGN_TASK_COMPLETED"
 msgstr[0] "Completa %(count)s misión en cualquier campaña"
 msgstr[1] "Completa %(count)s misiones en cualquier campaña"
 
-msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN"
-msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN"
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_MULTI"
+msgstr[0] "Consigue %(count)s comandante cualquiera de la lista"
+msgstr[1] "Consigue %(count)s comandantes cualesquiera de la lista"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_SINGLE"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_SINGLE"
+msgstr[0] "Consigue %(count)s comandante:"
+msgstr[1] "Consigue %(count)s comandantes:"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_DEFAULT"
+msgstr[0] "Consigue %(count)s comandante de cualquier tipo"
+msgstr[1] "Consigue %(count)s comandantes de cualquier tipo"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_RARITIES"
+msgstr[0] "Consigue %(count)s %(rarities)s comandante"
+msgstr[1] "Consigue %(count)s %(rarities)s comandantes"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_DEFAULT"
+msgstr[0] "Consigue %(count)s calcomanía"
+msgstr[1] "Consigue %(count)s calcomanías"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_RARITIES"
+msgstr[0] "Consigue %(count)s %(rarities)s calcomanía"
+msgstr[1] "Consigue %(count)s %(rarities)s calcomanías"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_DEFAULT"
+msgstr[0] "Consigue %(count)s bonificación económica de cualquier tipo"
+msgstr[1] "Consigue %(count)s bonificaciones económicas de cualquier tipo"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_RARITIES"
+msgstr[0] "Consigue %(count)s %(rarities)s bonificación económica"
+msgstr[1] "Consigue %(count)s %(rarities)s bonificaciones económicas"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_MULTI"
+msgstr[0] "Abre %(count)s contenedor de la lista"
+msgstr[1] "Abre %(count)s contenedores de la lista"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_SINGLE"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_SINGLE"
 msgstr[0] "Abre %(count)s contenedor"
 msgstr[1] "Abre %(count)s contenedores"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_DEFAULT"
+msgstr[0] "Abre %(count)s contenedor cualquiera"
+msgstr[1] "Abre %(count)s contenedores cualesquiera"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_PREMIUM"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_PREMIUM"
+msgstr[0] "Abre %(count)s contenedor prémium"
+msgstr[1] "Abre %(count)s contenedores prémium"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_DEFAULT"
+msgstr[0] "Obtén %(count)s mejora cualquiera"
+msgstr[1] "Obtén %(count)s mejoras cualesquiera"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_RARITIES"
+msgstr[0] "Obtén %(count)s mejora %(rarities)s"
+msgstr[1] "Obtén %(count)s mejoras %(rarities)s"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_DEFAULT"
+msgstr[0] "Obtén %(count)s camuflaje permanente cualquiera"
+msgstr[1] "Obtén %(count)s camuflajes permanentes cualesquiera"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_RARITIES"
+msgstr[0] "Obtén %(count)s camuflaje permanente (rareza: %(rarities)s)"
+msgstr[1] "Obtén %(count)s camuflajes permanentes (rareza: %(rarities)s)"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_MULTI"
+msgstr[0] "Investiga %(count)s barco de la lista"
+msgstr[1] "Investiga %(count)s barcos de la lista"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_DEFAULT"
+msgstr[0] "Investiga %(count)s barco"
+msgstr[1] "Investiga %(count)s barcos"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_FILTERED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_FILTERED"
+msgstr[0] "Investiga %(count)s %(shipClass)s %(nation)s%(level)s"
+msgstr[1] "Investiga %(count)s %(shipClass)s %(nation)s%(level)s"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_MULTI"
+msgstr[0] "Obtén %(count)s barco cualquiera de la lista"
+msgstr[1] "Obtén %(count)s barcos cualesquiera de la lista"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_DEFAULT"
+msgstr[0] "Obtén %(count)s barco especial o prémium"
+msgstr[1] "Obtén %(count)s barcos especiales o prémium"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_FILTERED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_FILTERED"
+msgstr[0] ""
+"Obtén %(count)s %(shipClass)s %(nation)s%(level)s especial o prémium"
+msgstr[1] ""
+"Obtén %(count)s %(shipClass)s %(nation)s%(level)s especiales o prémium"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_DEFAULT"
+msgstr[0] "Obtén %(count)s señal cualquiera"
+msgstr[1] "Obtén %(count)s señales cualesquiera"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_RARITIES"
+msgstr[0] "Recibe %(count)s señal %(rarities)s"
+msgstr[1] "Recibe %(count)s señales %(rarities)s"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SLOT_RECEIVED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SLOT_RECEIVED"
+msgstr[0] "Obtén %(count)s ranura libre"
+msgstr[1] "Obtén %(count)s ranuras libres"
 
 msgid "IDS_PL_SSE_CONDITIONS_IS_TASK_COMPLETED"
 msgid_plural "IDS_PL_SSE_CONDITIONS_IS_TASK_COMPLETED"
@@ -191515,6 +192917,16 @@ msgid "IDS_PL_SSE_CONDITIONS_PVE_SECONDARY_TASKS"
 msgid_plural "IDS_PL_SSE_CONDITIONS_PVE_SECONDARY_TASKS"
 msgstr[0] "completa %(count)s tarea adicional"
 msgstr[1] "completa %(count)s tareas adicionales"
+
+msgid "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_DEFAULT"
+msgstr[0] "Utiliza %(count)s señal de cualquier tipo en combates"
+msgstr[1] "Utiliza %(count)s señales de cualquier tipo en combates"
+
+msgid "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_RARITIES"
+msgstr[0] "Utiliza %(count)s señal %(rarities)s en combates"
+msgstr[1] "Utiliza %(count)s señales %(rarities)s en combates"
 
 msgid "IDS_PL_SSE_CONDITIONS_SPOT_PLANES"
 msgid_plural "IDS_PL_SSE_CONDITIONS_SPOT_PLANES"
@@ -191559,6 +192971,81 @@ msgid "IDS_PL_SSE_CONDITIONS_WIN_IN_BATTLES"
 msgid_plural "IDS_PL_SSE_CONDITIONS_WIN_IN_BATTLES"
 msgstr[0] "gana %(count)s vez"
 msgstr[1] "gana %(count)s veces"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_FEM_INANIM"
+msgstr[0] "estándar"
+msgstr[1] "estándar"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_ANIM"
+msgstr[0] "estándar"
+msgstr[1] "estándar"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_INANIM"
+msgstr[0] "común"
+msgstr[1] "comunes"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_FEM_INANIM"
+msgstr[0] "de élite"
+msgstr[1] "de élite"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_ANIM"
+msgstr[0] "de élite"
+msgstr[1] "de élite"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_INANIM"
+msgstr[0] "de élite"
+msgstr[1] "de élite"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_FEM_INANIM"
+msgstr[0] "legendaria"
+msgstr[1] "legendarias"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_ANIM"
+msgstr[0] "legendario"
+msgstr[1] "legendarios"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_INANIM"
+msgstr[0] "legendario"
+msgstr[1] "legendarios"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_FEM_INANIM"
+msgstr[0] "rara"
+msgstr[1] "raras"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_MAS_ANIM"
+msgstr[0] "raro"
+msgstr[1] "raros"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_MAS_INANIM"
+msgstr[0] "raro"
+msgstr[1] "raros"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_FEM_INANIM"
+msgstr[0] "especial"
+msgstr[1] "especiales"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_ANIM"
+msgstr[0] "especial"
+msgstr[1] "especiales"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_INANIM"
+msgstr[0] "especial"
+msgstr[1] "especiales"
 
 msgid "IDS_PL_SUBMARINE_CLASS"
 msgid_plural "IDS_PL_SUBMARINE_CLASS"
